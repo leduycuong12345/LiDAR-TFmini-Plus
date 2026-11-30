@@ -1,0 +1,226 @@
+# Nhận diện biển số xe Việt Nam (YOLO26)
+
+Cầm điện thoại hướng vào xe. Laptop hiện hình từ camera, **khoanh khung quanh biển số**, ghi chữ biển số lên khung và **lưu vào máy** (file Excel + ảnh).
+
+## Dùng ngay, không cần cài Python
+
+1. Vào trang **[Releases](https://github.com/PhamDoanTrungDuong/license-plate-detection/releases/latest)** và tải file `BienSo-...-windows.zip` ở mục **Assets** (~320 MB).
+2. **Giải nén** (chuột phải → *Extract All*). Không chạy thẳng trong file zip.
+3. Mở **`DOC_TRUOC.txt`** trong thư mục vừa giải nén, làm theo các bước, rồi bấm đúp vào **`BienSo.exe`**.
+
+| Cần | Ghi chú |
+|---|---|
+| Windows 10/11 64-bit, trống ~1,5 GB | Không cần Python, không cần mạng |
+| Camera laptop **hoặc** webcam rời cắm USB | Dùng được ngay; mở app là chọn camera theo tên |
+| *hoặc* điện thoại + cáp USB-C | Cài thêm [DroidCam](https://www.dev47apps.com) trên điện thoại và máy tính |
+
+Bản `.exe` đã mang sẵn model biển số, model đọc chữ và thư viện Visual C++ cần thiết. Lần đầu mở, Windows SmartScreen có thể cảnh báo: bấm **More info → Run anyway**.
+
+---
+
+## Chạy từ mã nguồn
+
+> 📘 Hướng dẫn chi tiết từng bước, kèm cách kiểm tra và xử lý lỗi: **[HUONG_DAN.md](HUONG_DAN.md)**. Phần dưới đây là bản tóm tắt.
+
+Có 2 cách để app biết đâu là biển số:
+
+| | Cách B: Model trên máy (mặc định) | Cách A: Model trên cloud (Roboflow) |
+|---|---|---|
+| Chuẩn bị | Không cần gì: `models/plate.pt` (tìm biển) và `models/chars.pt` (đọc chữ) có sẵn trong repo | Cần API key Roboflow |
+| Cần mạng | Không | Có |
+| Độ mượt | ~20 hình/giây, nhận diện ~7 lần/giây | ~20 hình/giây, nhận diện 1–3 lần/giây |
+| Chi phí | Miễn phí | Tốn credit Roboflow mỗi lần nhận diện |
+
+👉 Dùng **Cách B** (mặc định). Cách A chỉ cần khi muốn thử model cloud của Roboflow.
+
+---
+
+## Bước 1. Cài đặt
+
+Cần Windows và [Python 3.12](https://www.python.org/downloads/), cùng [Git](https://git-scm.com/download/win) để tải code. Mở PowerShell:
+
+```powershell
+git clone https://github.com/PhamDoanTrungDuong/license-plate-detection.git
+cd license-plate-detection
+py -3.12 -m venv .venv
+.venv\Scripts\pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+```
+
+> ⚠️ Không cài gói `roboflow` trên máy này. Nó lại kéo OpenCV bản headless về. Gói này chỉ cần trên Colab.
+
+---
+
+## Bước 2. Nối điện thoại làm webcam (qua cáp USB-C)
+
+1. Cài app **DroidCam** trên điện thoại (CH Play / App Store).
+2. Cài **DroidCam Client** trên laptop: https://www.dev47apps.com
+3. Bật **Gỡ lỗi USB** trên điện thoại:
+   - **Android:** Cài đặt → Thông tin điện thoại → bấm 7 lần vào **Số hiệu bản tạo**. Quay ra, vào **Tùy chọn nhà phát triển** → bật **Gỡ lỗi USB**.
+   - **iPhone:** không cần bước này, nhưng laptop phải cài **iTunes** hoặc **Apple Devices**.
+4. Cắm cáp, mở DroidCam trên điện thoại. Trên laptop, mở DroidCam Client, chọn biểu tượng **USB** rồi bấm **Start**. Laptop hiện hình từ điện thoại là được.
+5. Chạy `.venv\Scripts\python app.py`: app hiện **tên** từng camera (điện thoại, camera laptop, webcam rời) để chọn. Số thứ tự đổi giữa các lần cắm, nên dùng tên: `--source droid`, `--source integrated`, `--source usb`.
+
+---
+
+## Bước 3A. Dùng model trên cloud (Roboflow)
+
+Đặt API key (chỉ làm **1 lần**):
+
+```powershell
+setx ROBOFLOW_API_KEY "<key Roboflow của bạn>"
+```
+
+Sau đó **đóng PowerShell và mở cửa sổ mới** để key có hiệu lực.
+
+> 🔒 Không ghi key vào file nào trong dự án. Lấy key ở Roboflow → Settings → API Keys.
+
+Xong, sang **Bước 4** và chạy với `--detector roboflow`. Cách này chỉ có khi chạy từ mã nguồn, bản `.exe` không có.
+
+---
+
+## Bước 3B. *(Không bắt buộc)* Huấn luyện lại model chạy trên máy (Google Colab)
+
+> Repo đã có sẵn `models/plate.pt` (mAP50 = 0.974), nên **bỏ qua được bước này**. Chỉ làm khi muốn huấn luyện lại, ví dụ để thêm ảnh biển xanh hoặc biển đỏ.
+
+1. Vào https://colab.research.google.com → **New notebook**.
+2. Chọn **Runtime → Change runtime type → T4 GPU** → **Save**.
+3. Cất API key: bấm biểu tượng 🔑 **Secrets** ở cột trái → **Add new secret**:
+   - Name: `ROBOFLOW_API_KEY`
+   - Value: key của bạn
+   - Bật **Notebook access**
+4. Dán từng đoạn dưới đây vào **một ô riêng** rồi bấm ▶ chạy, xong ô này mới chạy ô tiếp theo:
+
+   **Ô 1: cài thư viện**
+   ```python
+   !pip install -q ultralytics roboflow
+   ```
+
+   **Ô 2: tải bộ ảnh biển số**
+   ```python
+   from google.colab import userdata
+   from roboflow import Roboflow
+   rf = Roboflow(api_key=userdata.get("ROBOFLOW_API_KEY"))
+   dataset = rf.workspace("vietnam-license").project("vietnam-license-plate-hjswj").version(2).download("yolov8")
+   ```
+
+   **Ô 3: huấn luyện (30–60 phút, đừng đóng tab)**
+   ```python
+   from ultralytics import YOLO
+   model = YOLO("yolo26n.pt")
+   model.train(data=f"{dataset.location}/data.yaml", epochs=60, imgsz=640, batch=32, patience=15)
+   print("mAP50 =", model.val().box.map50)
+   ```
+   Dòng cuối in `mAP50 = ...`, từ **0.90** trở lên là tốt.
+
+   **Ô 4: tải model về máy**
+   ```python
+   from google.colab import files
+   files.download("runs/detect/train/weights/best.pt")
+   ```
+5. Đổi tên file vừa tải từ `best.pt` thành **`plate.pt`**, chép vào `C:\SourceCode\Yolo\models\` (chưa có thư mục `models` thì tạo mới).
+
+Xong, sang **Bước 4** và chạy **không cần** `--detector`.
+
+---
+
+## Bước 4. Chạy app
+
+Mở PowerShell:
+
+```powershell
+cd C:\SourceCode\Yolo
+```
+
+Rồi chạy **một** trong các lệnh sau (thay `1` bằng số camera ở Bước 2):
+
+| Muốn làm gì | Cách A (cloud) | Cách B (trên máy) |
+|---|---|---|
+| Camera điện thoại | `.venv\Scripts\python app.py --detector roboflow --source 1` | `.venv\Scripts\python app.py --source 1` |
+| Thử 1 ảnh | `.venv\Scripts\python app.py --detector roboflow --source xe.jpg` | `.venv\Scripts\python app.py --source xe.jpg` |
+| Thử cả thư mục ảnh | `.venv\Scripts\python app.py --detector roboflow --source anh_xe` | `.venv\Scripts\python app.py --source anh_xe` |
+| Thử file video | `.venv\Scripts\python app.py --detector roboflow --source xe.mp4` | `.venv\Scripts\python app.py --source xe.mp4` |
+
+**Khi đang chạy:**
+- Hướng camera vào biển số, cách khoảng **1–3 m**, **giữ yên 2–3 giây**.
+- Khung **vàng** `Đang đọc...` là đang đọc chữ. Khung **xanh** kèm biển số (vd. `51F-123.45`) là đã đọc xong và **đã lưu**; cột bên phải hiện 5 biển mới lưu gần nhất.
+- App chỉ chốt khi đọc ra **cùng một chữ 3 lần**, để tránh lưu nhầm.
+- Phím `q` hoặc `Esc` để thoát. Phím `s` để chụp lưu khung hình đang thấy.
+- Với ảnh: bấm phím bất kỳ để sang ảnh tiếp.
+
+**Kết quả lưu ở:**
+
+| Ở đâu | Có gì |
+|---|---|
+| `output\plates.csv` | Danh sách biển số: ngày (`ngay`), giờ (`gio`), biển số, độ tin cậy. Mở bằng Excel được |
+| `output\crops\` | Ảnh cắt riêng biển số |
+| `output\frames\` | Ảnh toàn cảnh lúc đọc được |
+
+Cùng một biển số trong 30 giây chỉ được lưu 1 lần.
+
+**Bắn tốc độ** (nối bộ đo STM32 + TFmini Plus qua Arduino LCD): chạy
+`.venv\Scripts\python app.py --serial COM5 --limit 20`. App chỉ lưu biển xe chạy quá ngưỡng và gửi biển đó lên LCD.
+Xem HUONG_DAN.md, Phần 6B.
+
+---
+
+## Gặp lỗi?
+
+| Thông báo / hiện tượng | Cách xử lý |
+|---|---|
+| `Không mở được camera 1` | Kiểm tra DroidCam Client đã bấm **Start** chưa. Thử `--source 0` hoặc `--source 2`. Chạy lại lệnh tìm số camera ở Bước 2 |
+| `Chưa đặt biến môi trường ROBOFLOW_API_KEY` | Làm Bước 3A, nhớ **mở PowerShell mới** sau `setx` |
+| `Chưa có model biển số models/plate.pt` | Chưa làm Bước 3B. Dùng tạm `--detector roboflow` |
+| `The function is not implemented. Rebuild the library with Windows...` | OpenCV bị đổi sang bản headless (thường do cài thêm gói `roboflow`). Sửa: `.venv\Scripts\pip uninstall -y opencv-python-headless opencv-python` rồi `.venv\Scripts\pip install --no-deps opencv-python==4.12.0.88` |
+| Khung vàng mãi, không ra chữ | Đưa camera lại gần hơn, đủ sáng, giữ yên, biển số không bị nghiêng nhiều |
+| Đọc sai chữ | Đưa camera gần hơn, giữ thẳng, đủ sáng; giữ lâu hơn để app bỏ phiếu nhiều lần. Biển rơ-moóc có chữ R chưa đọc được |
+| Hình giật | Cách A chậm do phải gửi lên cloud, chuyển sang Cách B. Cách B vẫn giật thì mở `config.py`, đổi `IMGSZ = 640` thành `IMGSZ = 480` |
+
+---
+
+## Dành cho người sửa code
+
+**Đóng gói thành `.exe` để chia sẻ:**
+```powershell
+.venv\Scripts\pip install pyinstaller
+.venv\Scripts\pyinstaller BienSo.spec --noconfirm
+```
+Kết quả là thư mục `dist\BienSo\`, gồm `BienSo.exe`, `DOC_TRUOC.txt`, ảnh mẫu và thư mục `_internal`. Nén cả thư mục này thành `.zip` rồi gửi đi; người nhận giải nén ra rồi chạy `BienSo.exe`, không cần cài Python.
+- Model tìm biển (`models\plate.pt`) và model đọc chữ (`models\chars.pt`) được đóng gói sẵn, nên chạy được khi không có mạng.
+- Bản `.exe` **không có chế độ cloud** (`--detector roboflow`), vì người nhận không có API key Roboflow.
+- Kết quả ghi vào `output\` ngay cạnh `BienSo.exe`.
+
+**Chạy test:**
+```powershell
+.venv\Scripts\python -m unittest discover -s tests -v
+```
+
+**Cấu hình** nằm trong `config.py`: ngưỡng tin cậy `CONF`, kích thước ảnh `IMGSZ`, số lần bỏ phiếu `VOTES_TO_CONFIRM`, thời gian chống trùng `DEDUPE_SECONDS`, model id Roboflow `ROBOFLOW_MODEL`.
+
+**Các file:**
+
+| File | Làm gì |
+|---|---|
+| `app.py` | Chương trình chính: đọc camera/ảnh/video, phát hiện, vẽ khung, phím tắt |
+| `roboflow_detector.py` | Gọi model trên Roboflow (Cách A) |
+| `ui.py` | Vẽ giao diện: thanh trạng thái, khung + nhãn biển số, cột "Biển số vừa đọc" |
+| `ocr.py` | Cắt biển số, đọc từng ký tự bằng `chars.pt`, tự xoay biển nghiêng, đảo màu biển xanh |
+| `plate_text.py` | Sửa lỗi đọc nhầm (số 0 đọc thành chữ O, chữ A đọc thành số 4...), kiểm tra đúng định dạng biển VN, bỏ phiếu |
+| `storage.py` | Lưu ảnh và ghi `plates.csv` |
+| `train/train_plate.py` | Huấn luyện model ngoài Colab (giống Ô 3 ở Bước 3B) |
+| `datasets/` | Bộ ảnh biển số đã tải sẵn (225 MB) |
+
+---
+
+## Ghi nhận khi thử thật
+
+| Ngày | Điện thoại | Cách A/B | Hình/giây | Đọc đúng / số lần thử |
+|---|---|---|---|---|
+| | | | | |
+
+---
+
+## Nguồn dữ liệu và giấy phép
+
+- **Model biển số** `models/plate.pt`: YOLO26n ([Ultralytics](https://github.com/ultralytics/ultralytics), AGPL-3.0), huấn luyện trên dataset [vietnam-license-plate-hjswj v2](https://universe.roboflow.com/vietnam-license/vietnam-license-plate-hjswj/dataset/2) (CC BY 4.0).
+- **Ảnh mẫu** `samples/`: ảnh từ Wikimedia Commons (CC BY-SA) và từ dataset trên (CC BY 4.0). Nguồn và giấy phép từng ảnh ghi trong `samples/test_camera/NGUON_ANH.txt`.
+- **Model đọc chữ** `models/chars.pt`: YOLO26n huấn luyện trên dataset [character-license-plate v1](https://universe.roboflow.com/fat-y39us/character-license-plate/dataset/1) (CC BY 4.0, 9.168 ảnh cận biển số; không có chữ R).
