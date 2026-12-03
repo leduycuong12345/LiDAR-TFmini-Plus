@@ -159,7 +159,8 @@ def run_stream(cap: cv2.VideoCapture, model, reader: CharReader, store: PlateSto
             return
         plate, top_len, crop, shot, conf = shots[best[2]]
         shown = format_plate(plate, top_len)
-        link.send_plate(shown)  # gửi LCD trước: lưu có lỗi (đầy đĩa...) thì LCD vẫn hiện biển
+        #link.send_plate(shown)  # gửi LCD trước: lưu có lỗi (đầy đĩa...) thì LCD vẫn hiện biển 
+        link.send_plate(shown,kmh)  # gửi LCD trước: lưu có lỗi (đầy đĩa...) thì LCD vẫn hiện biển #edit by basicnewbie
         dup = time.time() - store.last_saved.get(plate, float("-inf")) < store.dedupe
         saved = save_plate(store, screen, plate, top_len, crop, shot, conf, kmh)
         note = "đã lưu" if saved else "biển này đã lưu trong 30 s trước" if dup else "CHƯA LƯU ĐƯỢC, xem ⚠ ở trên"
