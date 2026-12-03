@@ -7,3 +7,4 @@ D:/IT/TN_AnhDuy/TN_AnhDuy/RnD/Study/DisplayBy_LCD_I2C1/DisplayBy_LCD16x2_I2C1/Co
 D:/IT/TN_AnhDuy/TN_AnhDuy/RnD/Study/DisplayBy_LCD_I2C1/DisplayBy_LCD16x2_I2C1/Core/Src/stm32f1xx_it.c:157:6:DebugMon_Handler	4	static
 D:/IT/TN_AnhDuy/TN_AnhDuy/RnD/Study/DisplayBy_LCD_I2C1/DisplayBy_LCD16x2_I2C1/Core/Src/stm32f1xx_it.c:170:6:PendSV_Handler	4	static
 D:/IT/TN_AnhDuy/TN_AnhDuy/RnD/Study/DisplayBy_LCD_I2C1/DisplayBy_LCD16x2_I2C1/Core/Src/stm32f1xx_it.c:183:6:SysTick_Handler	8	static
+D:/IT/TN_AnhDuy/TN_AnhDuy/RnD/Study/DisplayBy_LCD_I2C1/DisplayBy_LCD16x2_I2C1/Core/Src/stm32f1xx_it.c:204:6:USART1_IRQHandler	8	static
