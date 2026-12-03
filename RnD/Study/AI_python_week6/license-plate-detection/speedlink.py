@@ -111,10 +111,12 @@ class SpeedLink:
     def pick(self, candidates: list, now: float):
         with self._lock:
             return self._matcher.pick(candidates, now)
-
-    def send_plate(self, text: str) -> None:
+    
+    #def send_plate(self, text: str) -> None:
+    def send_plate(self, text: str,kmh:float) -> None:#edit by basicnewbie
         try:
-            self.port.write(f"PLATE:{text[:LCD_COLS]}\n".encode("ascii", "replace"))
+            #self.port.write(f"PLATE:{text[:LCD_COLS]}\n".encode("ascii", "replace"))
+            self.port.write(f"PLATE:{text[:LCD_COLS]} ,v: {kmh} km/h \n".encode("ascii", "replace"))#edit by basicnewbie
         except (serial.SerialException, OSError) as e:
             print(f"⚠ Không gửi được biển {text} xuống LCD: {e}")
 
