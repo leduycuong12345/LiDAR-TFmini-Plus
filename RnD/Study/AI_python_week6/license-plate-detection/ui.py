@@ -41,6 +41,7 @@ KEYS = {
     "image": [("Phím bất kỳ", "Ảnh tiếp"), ("Q", "Thoát")],
 }
 
+SPEED_COLORS = {"ok": GREEN, "idle": MUTED, "bad": RED, "error": RED}
 
 def _font(name: str, size: int):
     try:
@@ -75,7 +76,7 @@ class Screen:
         self.recent.appendleft((crop.copy(), plate, time.strftime("%H:%M:%S"), conf, time.time()))
         self.saved += 1
 
-    def render(self, frame, boxes, fps: float | None, state: str = "live", info: str = "") -> np.ndarray:
+    def render(self, frame, boxes, fps: float | None, state: str = "live", info: str = "", speed=None) -> np.ndarray:
         """boxes: [(x1, y1, x2, y2), nhãn, đã_chốt]. Trả ảnh BGR rộng thêm PANEL_W bên phải.
 
         Mỗi khung chỉ dán chữ đã vẽ sẵn (_sprite) và cột phải đã vẽ sẵn (_panel); đổi cả ảnh sang Pillow mỗi
@@ -88,7 +89,9 @@ class Screen:
         for (x1, y1, x2, y2), label, done in boxes:
             self._box(canvas, x1, y1, x2, y2, label, done, w, h)
         self._top_bar(canvas, w, fps, state)
-        self._bottom_bar(canvas, w, h, state, info)
+        #edit by basicnewbie
+        self._bottom_bar(canvas, w, h, state, info, speed)
+        #edit by basicnewbie
         return canvas
 
     def _box(self, canvas, x1, y1, x2, y2, label, done, w, h) -> None:
@@ -120,7 +123,7 @@ class Screen:
         clock = _sprite(time.strftime("%H:%M:%S   %d/%m/%Y"), self.f_text, TEXT)
         _blit(canvas, clock, w - clock[0].shape[1] - 16, BAR_H // 2, center_y=True)
 
-    def _bottom_bar(self, canvas, w, h, state, info) -> None:
+    def _bottom_bar(self, canvas, w, h, state, info,speed=None) -> None:
         y0 = h - FOOT_H
         _shade(canvas[y0:h, :w])
         x = 12
@@ -131,9 +134,22 @@ class Screen:
             cv2.rectangle(canvas, (x, y0 + 7), (x + kw, h - 7), _bgr(BORDER), 1)
             _blit(canvas, cap, x + 7, y0 + FOOT_H // 2, center_y=True)
             x = _blit(canvas, _sprite(action, self.f_small, MUTED), x + kw + 8, y0 + FOOT_H // 2, center_y=True) + 22
-        if info:
+            
+        #add by basicnewbie
+        right = w - 16
+        if speed:  # ô tốc độ cố định ở góc phải, chữ to, có chữ kèm màu
+            text, level = speed
+            s = _sprite(text, self.f_label, SPEED_COLORS.get(level, MUTED))
+            sw = s[0].shape[1]
+            cv2.rectangle(canvas, (right - sw - 20, y0 + 3), (right, h - 3), _bgr(MUTED_BG), -1)
+            cv2.rectangle(canvas, (right - sw - 20, y0 + 3), (right, h - 3), _bgr(SPEED_COLORS.get(level, BORDER)), 1)
+            _blit(canvas, s, right - sw - 10, y0 + FOOT_H // 2, center_y=True)
+            right -= sw + 20 + 16
+        if info and right > x:
             s = _sprite(info, self.f_small, MUTED)
-            _blit(canvas, s, max(x, w - s[0].shape[1] - 16), y0 + FOOT_H // 2, center_y=True)
+            # vẽ trên view canvas[:, :right] để chữ dài tự bị cắt, không đè lên ô tốc độ / cột phải
+            _blit(canvas[:, :right], s, max(x, right - s[0].shape[1]), y0 + FOOT_H // 2, center_y=True)
+        #add by basicnewbie ending
 
     def _panel(self, h: int) -> np.ndarray:
         """Cột phải; chỉ vẽ lại khi có biển mới, khi nhãn MỚI hết hạn, hoặc khi đổi chiều cao."""

@@ -132,7 +132,7 @@ def run_images(folder: str, model, reader: CharReader, store: PlateStore, screen
                 save_plate(store, screen, plate, top_len, crop, frame, conf)
             print(f"{name}: {format_plate(plate, top_len) if ok else '(không đọc được: ' + plate + ')'}")
             drawn.append((box, format_plate(plate, top_len) if ok else "?", ok))
-        canvas = screen.render(frame, drawn, fps=None, state="image", info=name)
+        canvas = screen.render(frame, drawn, fps=None, state="image", info=name) 
         if not window_ready:  # chỉ đặt cỡ 1 lần, để cỡ người dùng tự kéo được giữ khi sang ảnh khác
             setup_window(WINDOW, canvas.shape[1], canvas.shape[0])
             window_ready = True
@@ -228,11 +228,21 @@ def run_stream(cap: cv2.VideoCapture, model, reader: CharReader, store: PlateSto
                     drawn, job = job.result(), None
             fps = 0.9 * fps + 0.1 / max(now - t_prev, 1e-6)
             t_prev = now
-            speed = "" if link is None else ("MẤT KẾT NỐI ARDUINO   ·   " if not link.connected else
-                     f"Tốc độ: {'--' if link.kmh is None else f'{link.kmh:.0f}'} km/h (ngưỡng {link.limit:g})   ·   ")
+            #edit by basicnewbie
+            speed = None
+            if link is not None:
+                if not link.connected:
+                    speed = ("MẤT KẾT NỐI ARDUINO", "error")
+                elif link.kmh is None:
+                    speed = (f"-- km/h  (ngưỡng {link.limit:g})", "idle")
+                elif link.kmh > link.limit:
+                    speed = (f"VƯỢT {link.kmh:.0f} km/h  (ngưỡng {link.limit:g})", "bad")
+                else:
+                    speed = (f"{link.kmh:.0f} km/h  (ngưỡng {link.limit:g})", "ok")
             canvas = screen.render(frame, drawn, fps, state="error" if now < error_until else "live",
-                                   info=speed + (f"Camera: {camera}   ·   " if camera else "")
-                                   + f"Lưu tại: {config.OUTPUT_DIR}")
+                                   info=(f"Camera: {camera}   ·   " if camera else "") + f"Lưu tại: {config.OUTPUT_DIR}",
+                                   speed=speed)
+            #edit by basicnewbie
             if not window_ready:
                 setup_window(WINDOW, canvas.shape[1], canvas.shape[0])
                 window_ready = True
@@ -376,12 +386,13 @@ def main() -> None:
         raise SystemExit("--serial cần camera hoặc video, không dùng với ảnh")
     link = None
     if args.serial:
+        print(f"Bắt đầu thử kết nối  STM32 ..........")
         try:  # chỉ cần pyserial khi bắn tốc độ: máy cài theo requirements cũ vẫn chạy được chế độ thường
             from speedlink import SpeedLink
         except ImportError:
             raise SystemExit("Thiếu thư viện pyserial. Chạy: .venv\\Scripts\\python -m pip install pyserial")
         link = SpeedLink(args.serial, args.baud, args.limit, config.VIOLATION_WAIT_SECONDS)
-        print(f"Đã nối Arduino ở {args.serial}: chỉ lưu biển xe chạy quá {args.limit:g} km/h (phím v: giả vi phạm)")
+        print(f"Đã nối STM32 ở {args.serial}: chỉ lưu biển xe chạy quá {args.limit:g} km/h (phím v: giả vi phạm)")
     try:
         if is_images:
             run_images(args.source, model, reader, store, screen)
@@ -415,4 +426,4 @@ if __name__ == "__main__":
             import traceback
 
             traceback.print_exc()
-            input("\nNhấn Enter để đóng...")
+            input("\nNhấn Enter để đóng...") 

@@ -53,7 +53,18 @@ class ViolationMatcher:
         kmh, self.kmh = self.kmh, None
         return (best if ready else None), kmh
 
+def simulate_speed(self):
+    speeds = [0, -650, -520, -300, 250, 450, 600]
 
+    while not self._stop.is_set():
+        cms = random.choice(speeds)
+
+        print(f"[STM32 SIM] RX: {cms} cm/s")
+
+        self.report(cms_to_kmh(cms), time.time())
+
+        time.sleep(0.5)
+        
 class SpeedLink:
     def __init__(self, port: str, baud: int, limit_kmh: float, wait_s: float):
         try:  # serial_for_url nhận cả "COM5" lẫn "loop://" (test)
@@ -69,7 +80,8 @@ class SpeedLink:
         self._matcher = ViolationMatcher(wait_s)
         self._lock = threading.Lock()
         self._stop = threading.Event()
-        self._thread = threading.Thread(target=self._read_loop, daemon=True)
+        self._thread = threading.Thread(target=self._read_loop, daemon=True) # temporate 
+        #self._thread = threading.Thread(target=self.simulate_speed,daemon=True) # fake data
         self._thread.start()
 
     def _read_loop(self) -> None:
@@ -80,7 +92,7 @@ class SpeedLink:
             except (serial.SerialException, OSError) as e:
                 self.connected, self.kmh = False, None
                 if not self._stop.is_set():
-                    print(f"⚠ Mất kết nối Arduino ({e}). Camera vẫn chạy nhưng không còn đo tốc độ.")
+                    print(f"⚠ Mất kết nối stm32 ({e}). Camera vẫn chạy nhưng không còn đo tốc độ.")
                 return
             if not buf.endswith(b"\n"):  # readline hết timeout giữa dòng: gom tiếp, kẻo "-6" + "50 cm/s" thành 50
                 buf = buf[-256:]  # dòng rác không có '\n' cũng không phình bộ nhớ
