@@ -116,7 +116,7 @@ class SpeedLink:
     def send_plate(self, text: str,kmh:float) -> None:#edit by basicnewbie
         try:
             #self.port.write(f"PLATE:{text[:LCD_COLS]}\n".encode("ascii", "replace"))
-            self.port.write(f"PLATE:{text[:LCD_COLS]} ,v: {kmh} km/h \n".encode("ascii", "replace"))#edit by basicnewbie
+            self.port.write(f"{text[:LCD_COLS]},XeViPham,v:{kmh:.1f} km/h \n".encode("ascii", "replace"))#edit by basicnewbie
         except (serial.SerialException, OSError) as e:
             print(f"⚠ Không gửi được biển {text} xuống LCD: {e}")
 
