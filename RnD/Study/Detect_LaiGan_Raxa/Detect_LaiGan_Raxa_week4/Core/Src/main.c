@@ -172,9 +172,11 @@ double calculateVelocity_laiGan_raXa_vatTheDungyen_khongPhatHienVatThe(uint16_t 
     {
         //logging for debuging the calculate
         char velocityMsg[200];
-        int len =snprintf(velocityMsg, sizeof(velocityMsg),
+        /*int len =snprintf(velocityMsg, sizeof(velocityMsg),
                                "=== KO THẤY vật thể nào chuyển động !!! ===\r\n");
-
+        */
+       int len =snprintf(velocityMsg, sizeof(velocityMsg),
+                               "0 cm/s \n");
         HAL_UART_Transmit(&huart2,
                                   (uint8_t *)velocityMsg,
                                   len,
@@ -193,10 +195,12 @@ double calculateVelocity_laiGan_raXa_vatTheDungyen_khongPhatHienVatThe(uint16_t 
     {
       //logging for debuging the calculate
         char velocityMsg[200];
-        int len =snprintf(velocityMsg, sizeof(velocityMsg),
+        /*int len =snprintf(velocityMsg, sizeof(velocityMsg),
                                "At calculateVelocity previousDistance: == currentDistance:  %.1d , detalTime: %lu  \r\n === calculated_velocity: 0 cm.s === phát hiện Vật thể ĐỨNG YÊN ở khoảng cách %.1d !!! ===\r\n",
                                distance,deltaTime,distance);
-
+        */
+       int len =snprintf(velocityMsg, sizeof(velocityMsg),
+                               "0 cm/s \n");
         HAL_UART_Transmit(&huart2,
                                   (uint8_t *)velocityMsg,
                                   len,
@@ -227,10 +231,12 @@ double calculateVelocity_laiGan_raXa_vatTheDungyen_khongPhatHienVatThe(uint16_t 
 
         //logging for debuging the calculate
         char velocityMsg[200];
-        int len =snprintf(velocityMsg, sizeof(velocityMsg),
+        /*int len =snprintf(velocityMsg, sizeof(velocityMsg),
                                "At calculateVelocity previousDistance: %.1d , currentDistance:  %.1d , deltaDistance: %ld   / detalTime: %lu  \r\n === calculated_velocity: -%.1d cm/s === Vật thể LẠI GẦN !!! ===\r\n",
                                oldPreviousDistance,distance,deltaDistance,deltaTime,velocity);
-
+        */
+        int len =snprintf(velocityMsg, sizeof(velocityMsg),
+                               "-%.1d cm/s \n", velocity);
         HAL_UART_Transmit(&huart2,
                                   (uint8_t *)velocityMsg,
                                   len,
@@ -262,10 +268,12 @@ double calculateVelocity_laiGan_raXa_vatTheDungyen_khongPhatHienVatThe(uint16_t 
 
         //logging for debuging the calculate
         char velocityMsg[200];
-        int len =snprintf(velocityMsg, sizeof(velocityMsg),
+        /*int len =snprintf(velocityMsg, sizeof(velocityMsg),
                                   "At calculateVelocity previousDistance: %.1d , currentDistance:  %.1d , deltaDistance: %.1d / detalTime: %lu  \r\n === calculated_velocity: +%.1d cm/s === Vật thể RA XA !!! === \r\n",
                                   oldPreviousDistance,distance,deltaDistance,deltaTime,velocity);
-
+        */
+        int len =snprintf(velocityMsg, sizeof(velocityMsg),
+                                  "+%.1d cm/s \n", velocity);
         HAL_UART_Transmit(&huart2,(uint8_t *)velocityMsg,
                                       len,
                                       1000);
