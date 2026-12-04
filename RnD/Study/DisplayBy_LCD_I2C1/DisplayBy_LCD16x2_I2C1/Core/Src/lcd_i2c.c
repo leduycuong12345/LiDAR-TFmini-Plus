@@ -62,7 +62,7 @@ void LCD_Init(I2C_HandleTypeDef *hi2c)
 {
     lcd_i2c = hi2c;
 
-    HAL_Delay(50);
+    HAL_Delay(100);
 
     // HD44780 initialization sequence
     LCD_Send4Bits(0x30, 0);
@@ -77,10 +77,12 @@ void LCD_Init(I2C_HandleTypeDef *hi2c)
     LCD_Send4Bits(0x20, 0);  // Enter 4-bit mode
     HAL_Delay(10);
 
-    LCD_SendCommand(0x28);   // 4-bit, 2-line, 5x8 font
-    LCD_SendCommand(0x0C);   // Display ON, cursor OFF
-    LCD_SendCommand(0x06);   // Entry mode
-    LCD_SendCommand(0x01);   // Clear display
+
+    LCD_SendCommand(0x28);   // 4-bit, 2 lines, 5x8 font
+    LCD_SendCommand(0x08);   // display off
+    LCD_SendCommand(0x01);   // clear
+    LCD_SendCommand(0x06);   // cursor increments
+    LCD_SendCommand(0x0C);   // display on, cursor off
 
     HAL_Delay(2);
 }

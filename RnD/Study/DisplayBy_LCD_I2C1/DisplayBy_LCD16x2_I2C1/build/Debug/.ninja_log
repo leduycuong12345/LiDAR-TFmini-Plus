@@ -2,12 +2,12 @@
 58	472	8173020661472027	CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj	362b82c45b501fc6
 63	811	8179886779013699	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj	7a4f0e3e7cc68d76
 86	508	8173020661755240	CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj	ee9112ffe2cef590
-28	736	8180365598408757	CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj	47063481b7da1031
+26	323	8180612543255309	CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj	47063481b7da1031
 134	1100	8179886779731026	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj	335bf55acf79570d
-262	1978	8180022665415220	CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj	b5c6ecc802dc5d46
+63	329	8180596438430360	CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj	b5c6ecc802dc5d46
 366	1379	8179886782051698	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj	424f47b9471e808c
 152	1042	8179886779904722	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.obj	8703f6c03249d108
-35	645	8179886778739654	CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj	5af7ff2c82ebe8bb
+51	319	8180596438317938	CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj	5af7ff2c82ebe8bb
 81	800	8179886779193536	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.obj	440ca64b31446dde
 117	1002	8179886779562904	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj	d0e334c7c3bb984a
 172	1063	8179886780113082	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj	9561450841a0bc5c
@@ -19,6 +19,6 @@
 276	1184	8179886781146722	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.obj	d9b0ded8940cc6a5
 333	1168	8179886781728444	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.obj	865bc04be6cab1ee
 100	1356	8179886779385364	cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj	ce39c78cb39e0bf
-738	1780	8180365605503938	DisplayBy_LCD16x2_I2C1.elf	57a452ced6b84220
-28	369	8180375350756885	CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj	47063481b7da1031
-371	740	8180375354194223	DisplayBy_LCD16x2_I2C1.elf	57a452ced6b84220
+325	627	8180612546241222	DisplayBy_LCD16x2_I2C1.elf	57a452ced6b84220
+32	342	8180614319222390	CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj	47063481b7da1031
+344	652	8180614322339168	DisplayBy_LCD16x2_I2C1.elf	57a452ced6b84220

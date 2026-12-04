@@ -2,8 +2,6 @@ Archive member included to satisfy reference by file (symbol)
 
 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubdf3.o)
                               CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj (__aeabi_ui2d)
-D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunsdfsi.o)
-                              CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj (__aeabi_d2uiz)
 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
                               CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj (__aeabi_fsub)
 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
@@ -18,8 +16,6 @@ D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/
                               D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o) (_fwalk_sglue)
 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-snprintf.o)
                               CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj (snprintf)
-D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sprintf.o)
-                              CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj (sprintf)
 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-stdio.o)
                               D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o) (__sread)
 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
@@ -42,8 +38,8 @@ D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/
                               D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (__libc_init_array)
 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
                               D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
-D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strlen.o)
-                              CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj (strlen)
+D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strcpy.o)
+                              CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj (strcpy)
 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
                               D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reent.o) (_free_r)
 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
@@ -797,6 +793,8 @@ Discarded input sections
                 0x00000000       0x2e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
  .text.HAL_GPIO_WritePin
                 0x00000000       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
+ .text.HAL_GPIO_TogglePin
+                0x00000000       0x32 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
  .text.HAL_GPIO_LockPin
                 0x00000000       0x4e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
  .text.HAL_GPIO_EXTI_IRQHandler
@@ -1567,6 +1565,8 @@ Discarded input sections
                 0x00000000       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.HAL_UART_MspDeInit
                 0x00000000       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+ .text.HAL_UART_Receive
+                0x00000000      0x12e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.HAL_UART_Transmit_IT
                 0x00000000       0x6a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.HAL_UART_Transmit_DMA
@@ -1745,6 +1745,8 @@ Discarded input sections
  .bss           0x00000000        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.LCD_Clear
                 0x00000000        0xe CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ .text.LCD_Print32
+                0x00000000       0x5e CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.displayOutput_UART2
                 0x00000000       0x3c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.displayOutput_UART1
@@ -1904,9 +1906,9 @@ Discarded input sections
  .data          0x00000000        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .bss           0x00000000        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .text.HAL_I2C_MspDeInit
-                0x00000000       0x44 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+                0x00000000       0x74 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .text.HAL_UART_MspDeInit
-                0x00000000       0x90 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+                0x00000000       0x6c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .debug_macro   0x00000000      0xade CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .debug_macro   0x00000000      0x21b CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .debug_macro   0x00000000       0x2e CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
@@ -2119,8 +2121,6 @@ Discarded input sections
  .bss           0x00000000        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
  .data          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubdf3.o)
  .bss           0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubdf3.o)
- .data          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunsdfsi.o)
- .bss           0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunsdfsi.o)
  .data          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
  .bss           0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
  .data          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
@@ -2174,11 +2174,6 @@ Discarded input sections
  .bss           0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-snprintf.o)
  .text._snprintf_r
                 0x00000000       0x5c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-snprintf.o)
- .text          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sprintf.o)
- .data          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sprintf.o)
- .bss           0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sprintf.o)
- .text._sprintf_r
-                0x00000000       0x3c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sprintf.o)
  .text          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-stdio.o)
  .data          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-stdio.o)
  .bss           0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-stdio.o)
@@ -2274,9 +2269,9 @@ Discarded input sections
                 0x00000000        0x1 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .bss.__lock___sfp_recursive_mutex
                 0x00000000        0x1 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
- .data          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strlen.o)
- .bss           0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strlen.o)
- .ARM.extab     0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strlen.o)
+ .text          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strcpy.o)
+ .data          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strcpy.o)
+ .bss           0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strcpy.o)
  .text          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
  .data          0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
  .bss           0x00000000        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
@@ -2389,7 +2384,7 @@ LOAD D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib
                 0x08000000                g_pfnVectors
                 0x0800010c                        . = ALIGN (0x4)
 
-.text           0x0800010c     0x4844
+.text           0x0800010c     0x4678
                 0x0800010c                        . = ALIGN (0x4)
  *(.text)
  .text          0x0800010c      0x378 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubdf3.o)
@@ -2408,482 +2403,466 @@ LOAD D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib
                 0x08000418                __aeabi_ul2d
                 0x08000428                __floatdidf
                 0x08000428                __aeabi_l2d
- .text          0x08000484       0x40 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunsdfsi.o)
-                0x08000484                __aeabi_d2uiz
-                0x08000484                __fixunsdfsi
- .text          0x080004c4      0x21c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
-                0x080004c4                __aeabi_frsub
-                0x080004cc                __subsf3
-                0x080004cc                __aeabi_fsub
-                0x080004d0                __aeabi_fadd
-                0x080004d0                __addsf3
-                0x08000630                __aeabi_ui2f
-                0x08000630                __floatunsisf
-                0x08000638                __aeabi_i2f
-                0x08000638                __floatsisf
-                0x08000654                __aeabi_ul2f
-                0x08000654                __floatundisf
-                0x08000664                __aeabi_l2f
-                0x08000664                __floatdisf
- .text          0x080006e0      0x2a0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
-                0x080006e0                __mulsf3
-                0x080006e0                __aeabi_fmul
-                0x08000848                __aeabi_fdiv
-                0x08000848                __divsf3
- .text          0x08000980       0x40 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
-                0x08000980                __fixunssfsi
-                0x08000980                __aeabi_f2uiz
- .text          0x080009c0       0x10 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strlen.o)
-                0x080009c0                strlen
+ .text          0x08000484      0x21c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+                0x08000484                __aeabi_frsub
+                0x0800048c                __subsf3
+                0x0800048c                __aeabi_fsub
+                0x08000490                __aeabi_fadd
+                0x08000490                __addsf3
+                0x080005f0                __aeabi_ui2f
+                0x080005f0                __floatunsisf
+                0x080005f8                __aeabi_i2f
+                0x080005f8                __floatsisf
+                0x08000614                __aeabi_ul2f
+                0x08000614                __floatundisf
+                0x08000624                __aeabi_l2f
+                0x08000624                __floatdisf
+ .text          0x080006a0      0x2a0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+                0x080006a0                __mulsf3
+                0x080006a0                __aeabi_fmul
+                0x08000808                __aeabi_fdiv
+                0x08000808                __divsf3
+ .text          0x08000940       0x40 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+                0x08000940                __fixunssfsi
+                0x08000940                __aeabi_f2uiz
  *(.text*)
  .text.deregister_tm_clones
-                0x080009d0       0x1c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x08000980       0x1c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
  .text.register_tm_clones
-                0x080009ec       0x24 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x0800099c       0x24 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
  .text.__do_global_dtors_aux
-                0x08000a10       0x28 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x080009c0       0x28 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
  .text.frame_dummy
-                0x08000a38       0x24 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x080009e8       0x24 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
  .text.SystemInit
-                0x08000a5c        0xc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
-                0x08000a5c                SystemInit
+                0x08000a0c        0xc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+                0x08000a0c                SystemInit
  .text.HAL_I2C_Init
-                0x08000a68      0x288 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
-                0x08000a68                HAL_I2C_Init
+                0x08000a18      0x288 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
+                0x08000a18                HAL_I2C_Init
  .text.HAL_I2C_Master_Transmit
-                0x08000cf0      0x1fc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
-                0x08000cf0                HAL_I2C_Master_Transmit
+                0x08000ca0      0x1fc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
+                0x08000ca0                HAL_I2C_Master_Transmit
  .text.I2C_MasterRequestWrite
-                0x08000eec      0x104 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
+                0x08000e9c      0x104 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
  .text.I2C_WaitOnFlagUntilTimeout
-                0x08000ff0       0xf4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
+                0x08000fa0       0xf4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
  .text.I2C_WaitOnMasterAddressFlagUntilTimeout
-                0x080010e4      0x140 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
+                0x08001094      0x140 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
  .text.I2C_WaitOnTXEFlagUntilTimeout
-                0x08001224       0x90 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
+                0x080011d4       0x90 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
  .text.I2C_WaitOnBTFFlagUntilTimeout
-                0x080012b4       0x90 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
+                0x08001264       0x90 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
  .text.I2C_IsAcknowledgeFailed
-                0x08001344       0x5c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
+                0x080012f4       0x5c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
  .text.HAL_Init
-                0x080013a0       0x2c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x080013a0                HAL_Init
+                0x08001350       0x2c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x08001350                HAL_Init
  .text.HAL_InitTick
-                0x080013cc       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x080013cc                HAL_InitTick
+                0x0800137c       0x60 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x0800137c                HAL_InitTick
  .text.HAL_IncTick
-                0x0800142c       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x0800142c                HAL_IncTick
+                0x080013dc       0x24 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x080013dc                HAL_IncTick
  .text.HAL_GetTick
-                0x08001450       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x08001450                HAL_GetTick
+                0x08001400       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x08001400                HAL_GetTick
  .text.HAL_Delay
-                0x08001464       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
-                0x08001464                HAL_Delay
+                0x08001414       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+                0x08001414                HAL_Delay
  .text.HAL_RCC_OscConfig
-                0x080014ac      0x504 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x080014ac                HAL_RCC_OscConfig
+                0x0800145c      0x504 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x0800145c                HAL_RCC_OscConfig
  .text.HAL_RCC_ClockConfig
-                0x080019b0      0x1d4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x080019b0                HAL_RCC_ClockConfig
+                0x08001960      0x1d4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08001960                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x08001b84       0xa8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08001b84                HAL_RCC_GetSysClockFreq
+                0x08001b34       0xa8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08001b34                HAL_RCC_GetSysClockFreq
  .text.HAL_RCC_GetHCLKFreq
-                0x08001c2c       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08001c2c                HAL_RCC_GetHCLKFreq
+                0x08001bdc       0x14 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08001bdc                HAL_RCC_GetHCLKFreq
  .text.HAL_RCC_GetPCLK1Freq
-                0x08001c40       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08001c40                HAL_RCC_GetPCLK1Freq
+                0x08001bf0       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08001bf0                HAL_RCC_GetPCLK1Freq
  .text.HAL_RCC_GetPCLK2Freq
-                0x08001c68       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
-                0x08001c68                HAL_RCC_GetPCLK2Freq
+                0x08001c18       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08001c18                HAL_RCC_GetPCLK2Freq
  .text.RCC_Delay
-                0x08001c90       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08001c40       0x3c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
  .text.HAL_GPIO_Init
-                0x08001ccc      0x2dc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
-                0x08001ccc                HAL_GPIO_Init
- .text.HAL_GPIO_TogglePin
-                0x08001fa8       0x32 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
-                0x08001fa8                HAL_GPIO_TogglePin
+                0x08001c7c      0x2dc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
+                0x08001c7c                HAL_GPIO_Init
  .text.HAL_DMA_Abort
-                0x08001fda       0x76 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
-                0x08001fda                HAL_DMA_Abort
+                0x08001f58       0x76 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
+                0x08001f58                HAL_DMA_Abort
+ *fill*         0x08001fce        0x2 
  .text.HAL_DMA_Abort_IT
-                0x08002050       0xf0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
-                0x08002050                HAL_DMA_Abort_IT
+                0x08001fd0       0xf0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
+                0x08001fd0                HAL_DMA_Abort_IT
  .text.__NVIC_SetPriorityGrouping
-                0x08002140       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x080020c0       0x48 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.__NVIC_GetPriorityGrouping
-                0x08002188       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x08002108       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.__NVIC_EnableIRQ
-                0x080021a4       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x08002124       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.__NVIC_SetPriority
-                0x080021dc       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x0800215c       0x54 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.NVIC_EncodePriority
-                0x08002230       0x6e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
- *fill*         0x0800229e        0x2 
+                0x080021b0       0x6e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+ *fill*         0x0800221e        0x2 
  .text.SysTick_Config
-                0x080022a0       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x08002220       0x44 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .text.HAL_NVIC_SetPriorityGrouping
-                0x080022e4       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
-                0x080022e4                HAL_NVIC_SetPriorityGrouping
+                0x08002264       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x08002264                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x080022fa       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
-                0x080022fa                HAL_NVIC_SetPriority
+                0x0800227a       0x38 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x0800227a                HAL_NVIC_SetPriority
  .text.HAL_NVIC_EnableIRQ
-                0x08002332       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
-                0x08002332                HAL_NVIC_EnableIRQ
+                0x080022b2       0x1c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x080022b2                HAL_NVIC_EnableIRQ
  .text.HAL_SYSTICK_Config
-                0x0800234e       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
-                0x0800234e                HAL_SYSTICK_Config
+                0x080022ce       0x18 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+                0x080022ce                HAL_SYSTICK_Config
  .text.HAL_UART_Init
-                0x08002366       0xa0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
-                0x08002366                HAL_UART_Init
+                0x080022e6       0xa0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x080022e6                HAL_UART_Init
  .text.HAL_UART_Transmit
-                0x08002406      0x116 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
-                0x08002406                HAL_UART_Transmit
- .text.HAL_UART_Receive
-                0x0800251c      0x12e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
-                0x0800251c                HAL_UART_Receive
+                0x08002386      0x116 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x08002386                HAL_UART_Transmit
  .text.HAL_UART_Receive_IT
-                0x0800264a       0x4a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
-                0x0800264a                HAL_UART_Receive_IT
+                0x0800249c       0x4a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x0800249c                HAL_UART_Receive_IT
+ *fill*         0x080024e6        0x2 
  .text.HAL_UART_IRQHandler
-                0x08002694      0x520 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
-                0x08002694                HAL_UART_IRQHandler
+                0x080024e8      0x520 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x080024e8                HAL_UART_IRQHandler
  .text.HAL_UART_TxCpltCallback
-                0x08002bb4       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
-                0x08002bb4                HAL_UART_TxCpltCallback
+                0x08002a08       0x12 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x08002a08                HAL_UART_TxCpltCallback
  .text.HAL_UARTEx_RxEventCallback
-                0x08002bc6       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
-                0x08002bc6                HAL_UARTEx_RxEventCallback
+                0x08002a1a       0x16 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x08002a1a                HAL_UARTEx_RxEventCallback
  .text.UART_WaitOnFlagUntilTimeout
-                0x08002bdc       0xb2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x08002a30       0xb2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_Start_Receive_IT
-                0x08002c8e       0x72 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
-                0x08002c8e                UART_Start_Receive_IT
+                0x08002ae2       0x72 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x08002ae2                UART_Start_Receive_IT
  .text.UART_EndRxTransfer
-                0x08002d00       0xc4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x08002b54       0xc4 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_DMAAbortOnError
-                0x08002dc4       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x08002c18       0x28 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_Transmit_IT
-                0x08002dec       0x9e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x08002c40       0x9e cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_EndTransmit_IT
-                0x08002e8a       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x08002cde       0x30 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.UART_Receive_IT
-                0x08002eba      0x17c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
- *fill*         0x08003036        0x2 
+                0x08002d0e      0x17c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+ *fill*         0x08002e8a        0x2 
  .text.UART_SetConfig
-                0x08003038      0x11c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+                0x08002e8c      0x11c cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .text.LCD_I2C_Write
-                0x08003154       0x28 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08002fa8       0x28 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.LCD_EnablePulse
-                0x0800317c       0x3a CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08002fd0       0x3a CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.LCD_Send4Bits
-                0x080031b6       0x3c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x0800300a       0x3c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.LCD_SendCommand
-                0x080031f2       0x42 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08003046       0x42 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.LCD_SendData
-                0x08003234       0x30 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08003088       0x30 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.LCD_Init
-                0x08003264       0x78 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x08003264                LCD_Init
+                0x080030b8       0x7c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x080030b8                LCD_Init
  .text.LCD_SetCursor
-                0x080032dc       0x4c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x080032dc                LCD_SetCursor
+                0x08003134       0x4c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08003134                LCD_SetCursor
  .text.LCD_SendChar
-                0x08003328       0x1a CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x08003328                LCD_SendChar
+                0x08003180       0x1a CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08003180                LCD_SendChar
  .text.LCD_SendString
-                0x08003342       0x2a CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x08003342                LCD_SendString
- .text.LCD_Print32
-                0x0800336c       0x5e CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x0800336c                LCD_Print32
- *fill*         0x080033ca        0x2 
- .text.UART_ReceiveString
-                0x080033cc       0x6c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x080033cc                UART_ReceiveString
- .text.UART2_ReceiveStringFromSTM32_And_SendToLCD
-                0x08003438       0x48 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x08003438                UART2_ReceiveStringFromSTM32_And_SendToLCD
+                0x0800319a       0x2a CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x0800319a                LCD_SendString
+ .text.UART2_Receive_And_SendToLCD
+                0x080031c4       0x9c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x080031c4                UART2_Receive_And_SendToLCD
  .text.tfmini_feed
-                0x08003480      0x110 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08003260      0x110 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.HAL_UART_RxCpltCallback
-                0x08003590       0x48 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x08003590                HAL_UART_RxCpltCallback
+                0x08003370       0xe4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08003370                HAL_UART_RxCpltCallback
  .text.HAL_UART_ErrorCallback
-                0x080035d8       0x80 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x080035d8                HAL_UART_ErrorCallback
+                0x08003454       0xa4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08003454                HAL_UART_ErrorCallback
  .text.calculateVelocity_laiGan_raXa_vatTheDungyen_khongPhatHienVatThe
-                0x08003658      0x240 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x08003658                calculateVelocity_laiGan_raXa_vatTheDungyen_khongPhatHienVatThe
- .text.main     0x08003898      0x10c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x08003898                main
+                0x080034f8      0x240 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x080034f8                calculateVelocity_laiGan_raXa_vatTheDungyen_khongPhatHienVatThe
+ .text.main     0x08003738       0xc4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08003738                main
  .text.SystemClock_Config
-                0x080039a4       0x76 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x080039a4                SystemClock_Config
- *fill*         0x08003a1a        0x2 
+                0x080037fc       0x76 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x080037fc                SystemClock_Config
+ *fill*         0x08003872        0x2 
  .text.MX_I2C1_Init
-                0x08003a1c       0x5c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08003874       0x5c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ .text.MX_I2C2_Init
+                0x080038d0       0x5c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.MX_USART1_UART_Init
-                0x08003a78       0x54 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x0800392c       0x54 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.MX_USART2_UART_Init
-                0x08003acc       0x54 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- .text.MX_USART3_UART_Init
-                0x08003b20       0x54 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08003980       0x54 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.MX_GPIO_Init
-                0x08003b74       0x44 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x080039d4       0x44 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .text.Error_Handler
-                0x08003bb8        0xc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x08003bb8                Error_Handler
+                0x08003a18        0xc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x08003a18                Error_Handler
  .text.NMI_Handler
-                0x08003bc4        0x8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08003bc4                NMI_Handler
+                0x08003a24        0x8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08003a24                NMI_Handler
  .text.HardFault_Handler
-                0x08003bcc        0x8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08003bcc                HardFault_Handler
+                0x08003a2c        0x8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08003a2c                HardFault_Handler
  .text.MemManage_Handler
-                0x08003bd4        0x8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08003bd4                MemManage_Handler
+                0x08003a34        0x8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08003a34                MemManage_Handler
  .text.BusFault_Handler
-                0x08003bdc        0x8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08003bdc                BusFault_Handler
+                0x08003a3c        0x8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08003a3c                BusFault_Handler
  .text.UsageFault_Handler
-                0x08003be4        0x8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08003be4                UsageFault_Handler
+                0x08003a44        0x8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08003a44                UsageFault_Handler
  .text.SVC_Handler
-                0x08003bec        0xc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08003bec                SVC_Handler
+                0x08003a4c        0xc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08003a4c                SVC_Handler
  .text.DebugMon_Handler
-                0x08003bf8        0xc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08003bf8                DebugMon_Handler
+                0x08003a58        0xc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08003a58                DebugMon_Handler
  .text.PendSV_Handler
-                0x08003c04        0xc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08003c04                PendSV_Handler
+                0x08003a64        0xc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08003a64                PendSV_Handler
  .text.SysTick_Handler
-                0x08003c10        0xc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08003c10                SysTick_Handler
+                0x08003a70        0xc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08003a70                SysTick_Handler
  .text.USART1_IRQHandler
-                0x08003c1c       0x14 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
-                0x08003c1c                USART1_IRQHandler
+                0x08003a7c       0x14 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08003a7c                USART1_IRQHandler
+ .text.USART2_IRQHandler
+                0x08003a90       0x14 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x08003a90                USART2_IRQHandler
  .text.HAL_MspInit
-                0x08003c30       0x64 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
-                0x08003c30                HAL_MspInit
+                0x08003aa4       0x64 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+                0x08003aa4                HAL_MspInit
  .text.HAL_I2C_MspInit
-                0x08003c94       0x7c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
-                0x08003c94                HAL_I2C_MspInit
+                0x08003b08       0xd8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+                0x08003b08                HAL_I2C_MspInit
  .text.HAL_UART_MspInit
-                0x08003d10      0x190 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
-                0x08003d10                HAL_UART_MspInit
- .text._sbrk    0x08003ea0       0x6c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
-                0x08003ea0                _sbrk
+                0x08003be0      0x128 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+                0x08003be0                HAL_UART_MspInit
+ .text._sbrk    0x08003d08       0x6c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
+                0x08003d08                _sbrk
  .text.Reset_Handler
-                0x08003f0c       0x48 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
-                0x08003f0c                Reset_Handler
+                0x08003d74       0x48 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
+                0x08003d74                Reset_Handler
  .text.Default_Handler
-                0x08003f54        0x2 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
-                0x08003f54                RTC_Alarm_IRQHandler
-                0x08003f54                EXTI2_IRQHandler
-                0x08003f54                TIM1_CC_IRQHandler
-                0x08003f54                PVD_IRQHandler
-                0x08003f54                EXTI3_IRQHandler
-                0x08003f54                EXTI0_IRQHandler
-                0x08003f54                I2C2_EV_IRQHandler
-                0x08003f54                ADC1_2_IRQHandler
-                0x08003f54                SPI1_IRQHandler
-                0x08003f54                TAMPER_IRQHandler
-                0x08003f54                DMA1_Channel4_IRQHandler
-                0x08003f54                USART3_IRQHandler
-                0x08003f54                RTC_IRQHandler
-                0x08003f54                DMA1_Channel7_IRQHandler
-                0x08003f54                CAN1_RX1_IRQHandler
-                0x08003f54                TIM4_IRQHandler
-                0x08003f54                I2C1_EV_IRQHandler
-                0x08003f54                DMA1_Channel6_IRQHandler
-                0x08003f54                TIM3_IRQHandler
-                0x08003f54                RCC_IRQHandler
-                0x08003f54                TIM1_TRG_COM_IRQHandler
-                0x08003f54                DMA1_Channel1_IRQHandler
-                0x08003f54                Default_Handler
-                0x08003f54                EXTI15_10_IRQHandler
-                0x08003f54                EXTI9_5_IRQHandler
-                0x08003f54                SPI2_IRQHandler
-                0x08003f54                DMA1_Channel5_IRQHandler
-                0x08003f54                EXTI4_IRQHandler
-                0x08003f54                USB_LP_CAN1_RX0_IRQHandler
-                0x08003f54                USB_HP_CAN1_TX_IRQHandler
-                0x08003f54                DMA1_Channel3_IRQHandler
-                0x08003f54                TIM1_UP_IRQHandler
-                0x08003f54                WWDG_IRQHandler
-                0x08003f54                TIM2_IRQHandler
-                0x08003f54                TIM1_BRK_IRQHandler
-                0x08003f54                EXTI1_IRQHandler
-                0x08003f54                USART2_IRQHandler
-                0x08003f54                I2C2_ER_IRQHandler
-                0x08003f54                DMA1_Channel2_IRQHandler
-                0x08003f54                CAN1_SCE_IRQHandler
-                0x08003f54                FLASH_IRQHandler
-                0x08003f54                I2C1_ER_IRQHandler
-                0x08003f54                USBWakeUp_IRQHandler
- *fill*         0x08003f56        0x2 
+                0x08003dbc        0x2 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
+                0x08003dbc                RTC_Alarm_IRQHandler
+                0x08003dbc                EXTI2_IRQHandler
+                0x08003dbc                TIM1_CC_IRQHandler
+                0x08003dbc                PVD_IRQHandler
+                0x08003dbc                EXTI3_IRQHandler
+                0x08003dbc                EXTI0_IRQHandler
+                0x08003dbc                I2C2_EV_IRQHandler
+                0x08003dbc                ADC1_2_IRQHandler
+                0x08003dbc                SPI1_IRQHandler
+                0x08003dbc                TAMPER_IRQHandler
+                0x08003dbc                DMA1_Channel4_IRQHandler
+                0x08003dbc                USART3_IRQHandler
+                0x08003dbc                RTC_IRQHandler
+                0x08003dbc                DMA1_Channel7_IRQHandler
+                0x08003dbc                CAN1_RX1_IRQHandler
+                0x08003dbc                TIM4_IRQHandler
+                0x08003dbc                I2C1_EV_IRQHandler
+                0x08003dbc                DMA1_Channel6_IRQHandler
+                0x08003dbc                TIM3_IRQHandler
+                0x08003dbc                RCC_IRQHandler
+                0x08003dbc                TIM1_TRG_COM_IRQHandler
+                0x08003dbc                DMA1_Channel1_IRQHandler
+                0x08003dbc                Default_Handler
+                0x08003dbc                EXTI15_10_IRQHandler
+                0x08003dbc                EXTI9_5_IRQHandler
+                0x08003dbc                SPI2_IRQHandler
+                0x08003dbc                DMA1_Channel5_IRQHandler
+                0x08003dbc                EXTI4_IRQHandler
+                0x08003dbc                USB_LP_CAN1_RX0_IRQHandler
+                0x08003dbc                USB_HP_CAN1_TX_IRQHandler
+                0x08003dbc                DMA1_Channel3_IRQHandler
+                0x08003dbc                TIM1_UP_IRQHandler
+                0x08003dbc                WWDG_IRQHandler
+                0x08003dbc                TIM2_IRQHandler
+                0x08003dbc                TIM1_BRK_IRQHandler
+                0x08003dbc                EXTI1_IRQHandler
+                0x08003dbc                I2C2_ER_IRQHandler
+                0x08003dbc                DMA1_Channel2_IRQHandler
+                0x08003dbc                CAN1_SCE_IRQHandler
+                0x08003dbc                FLASH_IRQHandler
+                0x08003dbc                I2C1_ER_IRQHandler
+                0x08003dbc                USBWakeUp_IRQHandler
+ *fill*         0x08003dbe        0x2 
  .text.snprintf
-                0x08003f58       0x64 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-snprintf.o)
-                0x08003f58                sniprintf
-                0x08003f58                snprintf
- .text.sprintf  0x08003fbc       0x44 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sprintf.o)
-                0x08003fbc                siprintf
-                0x08003fbc                sprintf
- .text.memset   0x08004000       0x10 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
-                0x08004000                memset
- .text.__errno  0x08004010        0xc D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-errno.o)
-                0x08004010                __errno
+                0x08003dc0       0x64 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-snprintf.o)
+                0x08003dc0                sniprintf
+                0x08003dc0                snprintf
+ .text.memset   0x08003e24       0x10 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+                0x08003e24                memset
+ .text.__errno  0x08003e34        0xc D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-errno.o)
+                0x08003e34                __errno
  .text.__libc_init_array
-                0x0800401c       0x48 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
-                0x0800401c                __libc_init_array
+                0x08003e40       0x48 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+                0x08003e40                __libc_init_array
  .text.__retarget_lock_acquire_recursive
-                0x08004064        0x2 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
-                0x08004064                __retarget_lock_acquire_recursive
+                0x08003e88        0x2 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
+                0x08003e88                __retarget_lock_acquire_recursive
  .text.__retarget_lock_release_recursive
-                0x08004066        0x2 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
-                0x08004066                __retarget_lock_release_recursive
- .text._free_r  0x08004068       0x94 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
-                0x08004068                _free_r
+                0x08003e8a        0x2 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
+                0x08003e8a                __retarget_lock_release_recursive
+ .text.strcpy   0x08003e8c       0x10 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strcpy.o)
+                0x08003e8c                strcpy
+ .text._free_r  0x08003e9c       0x94 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
+                0x08003e9c                _free_r
  .text.sbrk_aligned
-                0x080040fc       0x44 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+                0x08003f30       0x44 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
  .text._malloc_r
-                0x08004140       0xf8 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
-                0x08004140                _malloc_r
+                0x08003f74       0xf8 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+                0x08003f74                _malloc_r
  .text.__malloc_lock
-                0x08004238        0xc D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
-                0x08004238                __malloc_lock
+                0x0800406c        0xc D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+                0x0800406c                __malloc_lock
  .text.__malloc_unlock
-                0x08004244        0xc D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
-                0x08004244                __malloc_unlock
+                0x08004078        0xc D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+                0x08004078                __malloc_unlock
  .text.__ssputs_r
-                0x08004250       0xc0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-svfprintf.o)
-                0x08004250                __ssputs_r
+                0x08004084       0xc0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-svfprintf.o)
+                0x08004084                __ssputs_r
  .text._svfprintf_r
-                0x08004310      0x1f0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-svfprintf.o)
-                0x08004310                _svfiprintf_r
-                0x08004310                _svfprintf_r
+                0x08004144      0x1f0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-svfprintf.o)
+                0x08004144                _svfiprintf_r
+                0x08004144                _svfprintf_r
  .text._printf_common
-                0x08004500       0xea D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-vfprintf_i.o)
-                0x08004500                _printf_common
- *fill*         0x080045ea        0x2 
+                0x08004334       0xea D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-vfprintf_i.o)
+                0x08004334                _printf_common
+ *fill*         0x0800441e        0x2 
  .text._printf_i
-                0x080045ec      0x254 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-vfprintf_i.o)
-                0x080045ec                _printf_i
- .text.memmove  0x08004840       0x32 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memmove.o)
-                0x08004840                memmove
- *fill*         0x08004872        0x2 
- .text._sbrk_r  0x08004874       0x20 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
-                0x08004874                _sbrk_r
- .text.memchr   0x08004894       0x1c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memchr-stub.o)
-                0x08004894                memchr
- .text.memcpy   0x080048b0       0x1c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
-                0x080048b0                memcpy
+                0x08004420      0x254 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-vfprintf_i.o)
+                0x08004420                _printf_i
+ .text.memmove  0x08004674       0x32 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memmove.o)
+                0x08004674                memmove
+ *fill*         0x080046a6        0x2 
+ .text._sbrk_r  0x080046a8       0x20 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+                0x080046a8                _sbrk_r
+ .text.memchr   0x080046c8       0x1c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memchr-stub.o)
+                0x080046c8                memchr
+ .text.memcpy   0x080046e4       0x1c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
+                0x080046e4                memcpy
  .text._realloc_r
-                0x080048cc       0x5c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reallocr.o)
-                0x080048cc                _realloc_r
+                0x08004700       0x5c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reallocr.o)
+                0x08004700                _realloc_r
  .text._malloc_usable_size_r
-                0x08004928       0x10 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-msizer.o)
-                0x08004928                _malloc_usable_size_r
+                0x0800475c       0x10 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-msizer.o)
+                0x0800475c                _malloc_usable_size_r
  *(.glue_7)
- .glue_7        0x08004938        0x0 linker stubs
+ .glue_7        0x0800476c        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x08004938        0x0 linker stubs
+ .glue_7t       0x0800476c        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x08004938        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+ .eh_frame      0x0800476c        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
  *(.init)
- .init          0x08004938        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crti.o
-                0x08004938                _init
- .init          0x0800493c        0x8 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtn.o
+ .init          0x0800476c        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crti.o
+                0x0800476c                _init
+ .init          0x08004770        0x8 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtn.o
  *(.fini)
- .fini          0x08004944        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crti.o
-                0x08004944                _fini
- .fini          0x08004948        0x8 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtn.o
-                0x08004950                        . = ALIGN (0x4)
-                0x08004950                        _etext = .
+ .fini          0x08004778        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crti.o
+                0x08004778                _fini
+ .fini          0x0800477c        0x8 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtn.o
+                0x08004784                        . = ALIGN (0x4)
+                0x08004784                        _etext = .
 
-.vfp11_veneer   0x08004950        0x0
- .vfp11_veneer  0x08004950        0x0 linker stubs
+.vfp11_veneer   0x08004784        0x0
+ .vfp11_veneer  0x08004784        0x0 linker stubs
 
-.v4_bx          0x08004950        0x0
- .v4_bx         0x08004950        0x0 linker stubs
+.v4_bx          0x08004784        0x0
+ .v4_bx         0x08004784        0x0 linker stubs
 
-.iplt           0x08004950        0x0
- .iplt          0x08004950        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+.iplt           0x08004784        0x0
+ .iplt          0x08004784        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.rodata         0x08004950      0x110
-                0x08004950                        . = ALIGN (0x4)
+.rodata         0x08004784       0xd8
+                0x08004784                        . = ALIGN (0x4)
  *(.rodata)
- .rodata        0x08004950       0xae CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ .rodata        0x08004784       0x75 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  *(.rodata*)
- *fill*         0x080049fe        0x2 
+ *fill*         0x080047f9        0x3 
  .rodata.AHBPrescTable
-                0x08004a00       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
-                0x08004a00                AHBPrescTable
+                0x080047fc       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+                0x080047fc                AHBPrescTable
  .rodata.APBPrescTable
-                0x08004a10        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
-                0x08004a10                APBPrescTable
+                0x0800480c        0x8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+                0x0800480c                APBPrescTable
  .rodata.aPLLMULFactorTable.1
-                0x08004a18       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08004814       0x10 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
  .rodata.aPredivFactorTable.0
-                0x08004a28        0x2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+                0x08004824        0x2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
  .rodata._svfprintf_r.str1.1
-                0x08004a2a       0x33 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-svfprintf.o)
+                0x08004826       0x33 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-svfprintf.o)
                                  0x11 (size before relaxing)
  .rodata._printf_i.str1.1
-                0x08004a5d        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-vfprintf_i.o)
+                0x08004859        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-vfprintf_i.o)
                                  0x22 (size before relaxing)
-                0x08004a60                        . = ALIGN (0x4)
- *fill*         0x08004a5d        0x3 
+                0x0800485c                        . = ALIGN (0x4)
+ *fill*         0x08004859        0x3 
 
-.ARM.extab      0x08004a60        0x0
-                0x08004a60                        . = ALIGN (0x4)
+.ARM.extab      0x0800485c        0x0
+                0x0800485c                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08004a60                        . = ALIGN (0x4)
+                0x0800485c                        . = ALIGN (0x4)
 
-.ARM            0x08004a60        0x8
-                0x08004a60                        . = ALIGN (0x4)
-                0x08004a60                        __exidx_start = .
+.ARM            0x0800485c        0x0
+                0x0800485c                        . = ALIGN (0x4)
+                0x0800485c                        __exidx_start = .
  *(.ARM.exidx*)
- .ARM.exidx     0x08004a60        0x8 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strlen.o)
-                0x08004a68                        __exidx_end = .
-                0x08004a68                        . = ALIGN (0x4)
+                0x0800485c                        __exidx_end = .
+                0x0800485c                        . = ALIGN (0x4)
 
-.preinit_array  0x08004a68        0x0
-                0x08004a68                        . = ALIGN (0x4)
-                0x08004a68                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x0800485c        0x0
+                0x0800485c                        . = ALIGN (0x4)
+                0x0800485c                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08004a68                        PROVIDE (__preinit_array_end = .)
-                0x08004a68                        . = ALIGN (0x4)
+                0x0800485c                        PROVIDE (__preinit_array_end = .)
+                0x0800485c                        . = ALIGN (0x4)
 
-.init_array     0x08004a68        0x4
-                0x08004a68                        . = ALIGN (0x4)
-                0x08004a68                        PROVIDE (__init_array_start = .)
+.init_array     0x0800485c        0x4
+                0x0800485c                        . = ALIGN (0x4)
+                0x0800485c                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08004a68        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
-                0x08004a6c                        PROVIDE (__init_array_end = .)
-                0x08004a6c                        . = ALIGN (0x4)
+ .init_array    0x0800485c        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+                0x08004860                        PROVIDE (__init_array_end = .)
+                0x08004860                        . = ALIGN (0x4)
 
-.fini_array     0x08004a6c        0x4
-                0x08004a6c                        . = ALIGN (0x4)
+.fini_array     0x08004860        0x4
+                0x08004860                        . = ALIGN (0x4)
                 [!provide]                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08004a6c        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+ .fini_array    0x08004860        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
                 [!provide]                        PROVIDE (__fini_array_end = .)
-                0x08004a70                        . = ALIGN (0x4)
-                0x08004a70                        _sidata = LOADADDR (.data)
+                0x08004864                        . = ALIGN (0x4)
+                0x08004864                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x08004a70        0x0
- .rel.iplt      0x08004a70        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
+.rel.dyn        0x08004864        0x0
+ .rel.iplt      0x08004864        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.data           0x20000000       0x5c load address 0x08004a70
+.data           0x20000000       0x5c load address 0x08004864
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -2911,16 +2890,16 @@ LOAD D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib
                 0x2000005c                        . = ALIGN (0x4)
 
 .tm_clone_table
-                0x2000005c        0x0 load address 0x08004acc
+                0x2000005c        0x0 load address 0x080048c0
  .tm_clone_table
                 0x2000005c        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
  .tm_clone_table
                 0x2000005c        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtend.o
 
-.igot.plt       0x2000005c        0x0 load address 0x08004acc
+.igot.plt       0x2000005c        0x0 load address 0x080048c0
  .igot.plt      0x2000005c        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtbegin.o
 
-.tdata          0x2000005c        0x0 load address 0x08004acc
+.tdata          0x2000005c        0x0 load address 0x080048c0
  *(.tdata .tdata.* .gnu.linkonce.td.*)
                 0x2000005c                        . = ALIGN (0x4)
                 0x2000005c                        _edata = .
@@ -2937,7 +2916,7 @@ LOAD D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib
                 [!provide]                        PROVIDE (__data_source_end = __tdata_source_end)
                 [!provide]                        PROVIDE (__data_source_size = (__data_source_end - __data_source))
 
-.tbss           0x2000005c        0x0 load address 0x08004acc
+.tbss           0x2000005c        0x0 load address 0x080048c0
                 0x2000005c                        _sbss = .
                 0x2000005c                        __bss_start__ = _sbss
  *(.tbss .tbss.*)
@@ -2954,7 +2933,7 @@ LOAD D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib
                 [!provide]                        PROVIDE (__arm32_tls_tcb_offset = MAX (0x8, __tls_align))
                 [!provide]                        PROVIDE (__arm64_tls_tcb_offset = MAX (0x10, __tls_align))
 
-.bss            0x2000005c      0x348 load address 0x08004acc
+.bss            0x2000005c      0x3d4 load address 0x080048c0
  *(.bss)
  *(.bss*)
  .bss.completed.1
@@ -2966,75 +2945,83 @@ LOAD D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib
  .bss.lcd_i2c   0x2000007c        0x4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .bss.hi2c1     0x20000080       0x54 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
                 0x20000080                hi2c1
- .bss.huart1    0x200000d4       0x48 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x200000d4                huart1
- .bss.huart2    0x2000011c       0x48 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x2000011c                huart2
- .bss.huart3    0x20000164       0x48 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x20000164                huart3
- .bss.rx_byte   0x200001ac        0x1 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- *fill*         0x200001ad        0x3 
- .bss.frame     0x200001b0        0x9 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- .bss.idx       0x200001b9        0x1 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ .bss.hi2c2     0x200000d4       0x54 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x200000d4                hi2c2
+ .bss.huart1    0x20000128       0x48 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x20000128                huart1
+ .bss.huart2    0x20000170       0x48 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x20000170                huart2
+ .bss.rx2_byte  0x200001b8        0x1 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x200001b8                rx2_byte
+ *fill*         0x200001b9        0x3 
+ .bss.rx2_buffer
+                0x200001bc       0x80 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x200001bc                rx2_buffer
+ .bss.rx2_line  0x2000023c       0x80 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x2000023c                rx2_line
+ .bss.rx2_index
+                0x200002bc        0x2 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x200002bc                rx2_index
+ .bss.rx2_ready
+                0x200002be        0x1 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x200002be                rx2_ready
+ .bss.rx_byte   0x200002bf        0x1 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ .bss.frame     0x200002c0        0x9 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ .bss.idx       0x200002c9        0x1 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .bss.data_ready
-                0x200001ba        0x1 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- *fill*         0x200001bb        0x1 
+                0x200002ca        0x1 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ *fill*         0x200002cb        0x1 
  .bss.lidar_dist
-                0x200001bc        0x2 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x200002cc        0x2 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .bss.lidar_str
-                0x200001be        0x2 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x200002ce        0x2 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .bss.lidar_temp
-                0x200001c0        0x4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- .bss.rx_count  0x200001c4        0x4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x200001c4                rx_count
+                0x200002d0        0x4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ .bss.rx_count  0x200002d4        0x4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x200002d4                rx_count
  .bss.err_count
-                0x200001c8        0x4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                0x200001c8                err_count
+                0x200002d8        0x4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x200002d8                err_count
  .bss.previousDistance
-                0x200001cc        0x2 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- *fill*         0x200001ce        0x2 
+                0x200002dc        0x2 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ *fill*         0x200002de        0x2 
  .bss.previousTime
-                0x200001d0        0x4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- .bss.index.1   0x200001d4        0x2 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- *fill*         0x200001d6        0x2 
- .bss.rx_buffer.0
-                0x200001d8       0x80 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x200002e0        0x4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .bss.__sbrk_heap_end
-                0x20000258        0x4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
- .bss.__sf      0x2000025c      0x138 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
-                0x2000025c                __sf
- .bss.errno     0x20000394        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reent.o)
-                0x20000394                errno
+                0x200002e4        0x4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
+ .bss.__sf      0x200002e8      0x138 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
+                0x200002e8                __sf
+ .bss.errno     0x20000420        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reent.o)
+                0x20000420                errno
  .bss.__lock___malloc_recursive_mutex
-                0x20000398        0x1 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
-                0x20000398                __lock___malloc_recursive_mutex
- *fill*         0x20000399        0x3 
+                0x20000424        0x1 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
+                0x20000424                __lock___malloc_recursive_mutex
+ *fill*         0x20000425        0x3 
  .bss.__malloc_sbrk_start
-                0x2000039c        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
-                0x2000039c                __malloc_sbrk_start
+                0x20000428        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+                0x20000428                __malloc_sbrk_start
  .bss.__malloc_free_list
-                0x200003a0        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
-                0x200003a0                __malloc_free_list
+                0x2000042c        0x4 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+                0x2000042c                __malloc_free_list
  *(COMMON)
-                0x200003a4                        . = ALIGN (0x4)
-                0x200003a4                        _ebss = .
-                0x200003a4                        __bss_end__ = _ebss
+                0x20000430                        . = ALIGN (0x4)
+                0x20000430                        _ebss = .
+                0x20000430                        __bss_end__ = _ebss
                 [!provide]                        PROVIDE (__bss_end = .)
                 [!provide]                        PROVIDE (__non_tls_bss_start = ADDR (.bss))
                 [!provide]                        PROVIDE (__bss_start = __tbss_start)
                 [!provide]                        PROVIDE (__bss_size = (__bss_end - __bss_start))
 
 ._user_heap_stack
-                0x200003a4      0x604 load address 0x08004acc
-                0x200003a8                        . = ALIGN (0x8)
- *fill*         0x200003a4        0x4 
+                0x20000430      0x600 load address 0x080048c0
+                0x20000430                        . = ALIGN (0x8)
                 [!provide]                        PROVIDE (end = .)
-                0x200003a8                        PROVIDE (_end = .)
-                0x200005a8                        . = (. + _Min_Heap_Size)
- *fill*         0x200003a8      0x200 
-                0x200009a8                        . = (. + _Min_Stack_Size)
- *fill*         0x200005a8      0x400 
-                0x200009a8                        . = ALIGN (0x8)
+                0x20000430                        PROVIDE (_end = .)
+                0x20000630                        . = (. + _Min_Heap_Size)
+ *fill*         0x20000430      0x200 
+                0x20000a30                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000630      0x400 
+                0x20000a30                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a:*(*)
@@ -3078,59 +3065,55 @@ LOAD linker stubs
  .ARM.attributes
                 0x00000287       0x1d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubdf3.o)
  .ARM.attributes
-                0x000002a4       0x1d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunsdfsi.o)
+                0x000002a4       0x1d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
  .ARM.attributes
-                0x000002c1       0x1d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+                0x000002c1       0x1d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
  .ARM.attributes
-                0x000002de       0x1d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+                0x000002de       0x1d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
  .ARM.attributes
-                0x000002fb       0x1d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+                0x000002fb       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
  .ARM.attributes
-                0x00000318       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
+                0x00000328       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-snprintf.o)
  .ARM.attributes
-                0x00000345       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-snprintf.o)
+                0x00000355       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
  .ARM.attributes
-                0x00000372       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sprintf.o)
+                0x00000382       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reent.o)
  .ARM.attributes
-                0x0000039f       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+                0x000003af       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
  .ARM.attributes
-                0x000003cc       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reent.o)
+                0x000003dc       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-errno.o)
  .ARM.attributes
-                0x000003f9       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-impure.o)
+                0x00000409       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
  .ARM.attributes
-                0x00000426       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-errno.o)
+                0x00000436       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
  .ARM.attributes
-                0x00000453       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+                0x00000463       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strcpy.o)
  .ARM.attributes
-                0x00000480       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
+                0x00000490       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
  .ARM.attributes
-                0x000004ad       0x17 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strlen.o)
+                0x000004bd       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
  .ARM.attributes
-                0x000004c4       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
+                0x000004ea       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
  .ARM.attributes
-                0x000004f1       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+                0x00000517       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-svfprintf.o)
  .ARM.attributes
-                0x0000051e       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+                0x00000544       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-vfprintf_i.o)
  .ARM.attributes
-                0x0000054b       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-svfprintf.o)
+                0x00000571       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memmove.o)
  .ARM.attributes
-                0x00000578       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-vfprintf_i.o)
+                0x0000059e       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
  .ARM.attributes
-                0x000005a5       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memmove.o)
+                0x000005cb       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memchr-stub.o)
  .ARM.attributes
-                0x000005d2       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+                0x000005f8       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
  .ARM.attributes
-                0x000005ff       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memchr-stub.o)
+                0x00000625       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reallocr.o)
  .ARM.attributes
-                0x0000062c       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
+                0x00000652       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-msizer.o)
  .ARM.attributes
-                0x00000659       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reallocr.o)
+                0x0000067f       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtend.o
  .ARM.attributes
-                0x00000686       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-msizer.o)
- .ARM.attributes
-                0x000006b3       0x2d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtend.o
- .ARM.attributes
-                0x000006e0       0x1d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtn.o
+                0x000006ac       0x1d D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp/crtn.o
 
 .comment        0x00000000       0x46
  .comment       0x00000000       0x46 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
@@ -3158,7 +3141,7 @@ LOAD linker stubs
  .comment       0x00000046        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
                                  0x47 (size before relaxing)
 
-.debug_info     0x00000000     0xa4be
+.debug_info     0x00000000     0xa43a
  .debug_info    0x00000000      0x222 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_info    0x00000222     0x2524 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
  .debug_info    0x00002746      0x704 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
@@ -3167,13 +3150,13 @@ LOAD linker stubs
  .debug_info    0x00003bca      0x6d2 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
  .debug_info    0x0000429c      0xa87 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .debug_info    0x00004d23     0x2eed cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
- .debug_info    0x00007c10     0x1419 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- .debug_info    0x00009029      0x5eb CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
- .debug_info    0x00009614      0xd12 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
- .debug_info    0x0000a326      0x168 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
- .debug_info    0x0000a48e       0x30 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
+ .debug_info    0x00007c10     0x1378 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ .debug_info    0x00008f88      0x603 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+ .debug_info    0x0000958b      0xd17 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_info    0x0000a2a2      0x168 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
+ .debug_info    0x0000a40a       0x30 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
 
-.debug_abbrev   0x00000000     0x19d3
+.debug_abbrev   0x00000000     0x1a0e
  .debug_abbrev  0x00000000      0x13f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_abbrev  0x0000013f      0x2a3 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
  .debug_abbrev  0x000003e2      0x201 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
@@ -3182,11 +3165,11 @@ LOAD linker stubs
  .debug_abbrev  0x00000a60      0x20b cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
  .debug_abbrev  0x00000c6b      0x2f8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .debug_abbrev  0x00000f63      0x2f8 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
- .debug_abbrev  0x0000125b      0x358 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- .debug_abbrev  0x000015b3      0x176 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
- .debug_abbrev  0x00001729      0x1ca CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
- .debug_abbrev  0x000018f3       0xbc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
- .debug_abbrev  0x000019af       0x24 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
+ .debug_abbrev  0x0000125b      0x365 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ .debug_abbrev  0x000015c0      0x178 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+ .debug_abbrev  0x00001738      0x1f6 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_abbrev  0x0000192e       0xbc CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
+ .debug_abbrev  0x000019ea       0x24 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
 
 .debug_aranges  0x00000000      0xa00
  .debug_aranges
@@ -3206,9 +3189,9 @@ LOAD linker stubs
  .debug_aranges
                 0x00000618      0x208 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .debug_aranges
-                0x00000820       0xf0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x00000820       0xe8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .debug_aranges
-                0x00000910       0x68 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x00000908       0x70 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
  .debug_aranges
                 0x00000978       0x40 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .debug_aranges
@@ -3217,7 +3200,7 @@ LOAD linker stubs
                 0x000009d8       0x28 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
 
 .debug_rnglists
-                0x00000000      0x7d4
+                0x00000000      0x7d6
  .debug_rnglists
                 0x00000000       0x1a cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_rnglists
@@ -3235,15 +3218,15 @@ LOAD linker stubs
  .debug_rnglists
                 0x000004c3      0x1bc cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
  .debug_rnglists
-                0x0000067f       0xb3 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                0x0000067f       0xaf CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
  .debug_rnglists
-                0x00000732       0x49 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                0x0000072e       0x4f CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
  .debug_rnglists
-                0x0000077b       0x2d CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+                0x0000077d       0x2d CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
  .debug_rnglists
-                0x000007a8       0x13 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
+                0x000007aa       0x13 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
  .debug_rnglists
-                0x000007bb       0x19 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
+                0x000007bd       0x19 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
 
 .debug_macro    0x00000000    0x173b8
  .debug_macro   0x00000000      0x198 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
@@ -3319,7 +3302,7 @@ LOAD linker stubs
  .debug_macro   0x00017109       0x73 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
  .debug_macro   0x0001717c      0x23c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
 
-.debug_line     0x00000000     0xc1a7
+.debug_line     0x00000000     0xc1e4
  .debug_line    0x00000000      0x744 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_line    0x00000744     0x3b72 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
  .debug_line    0x000042b6      0x978 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
@@ -3328,41 +3311,41 @@ LOAD linker stubs
  .debug_line    0x0000640a      0xd79 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
  .debug_line    0x00007183      0xb51 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .debug_line    0x00007cd4     0x2491 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
- .debug_line    0x0000a165      0xd3c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- .debug_line    0x0000aea1      0x78c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
- .debug_line    0x0000b62d      0x7d6 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
- .debug_line    0x0000be03      0x32c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
- .debug_line    0x0000c12f       0x78 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
+ .debug_line    0x0000a165      0xd67 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ .debug_line    0x0000aecc      0x7a4 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+ .debug_line    0x0000b670      0x7d0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_line    0x0000be40      0x32c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
+ .debug_line    0x0000c16c       0x78 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
 
-.debug_str      0x00000000    0x84a19
- .debug_str     0x00000000    0x84a19 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
+.debug_str      0x00000000    0x84a25
+ .debug_str     0x00000000    0x84a25 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
                               0x7e443 (size before relaxing)
- .debug_str     0x00084a19        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
+ .debug_str     0x00084a25        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
                               0x7f50a (size before relaxing)
- .debug_str     0x00084a19        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
+ .debug_str     0x00084a25        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
                               0x7eb76 (size before relaxing)
- .debug_str     0x00084a19        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
+ .debug_str     0x00084a25        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.obj
                               0x7e872 (size before relaxing)
- .debug_str     0x00084a19        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
+ .debug_str     0x00084a25        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.obj
                               0x7e7c9 (size before relaxing)
- .debug_str     0x00084a19        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
+ .debug_str     0x00084a25        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
                               0x7e7ec (size before relaxing)
- .debug_str     0x00084a19        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
+ .debug_str     0x00084a25        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
                               0x7eac2 (size before relaxing)
- .debug_str     0x00084a19        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
+ .debug_str     0x00084a25        0x0 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
                               0x7eee3 (size before relaxing)
- .debug_str     0x00084a19        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
-                              0x8229a (size before relaxing)
- .debug_str     0x00084a19        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
-                              0x7e868 (size before relaxing)
- .debug_str     0x00084a19        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_str     0x00084a25        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+                              0x82252 (size before relaxing)
+ .debug_str     0x00084a25        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+                              0x7e881 (size before relaxing)
+ .debug_str     0x00084a25        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
                               0x7ee50 (size before relaxing)
- .debug_str     0x00084a19        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
+ .debug_str     0x00084a25        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
                                0x71d6 (size before relaxing)
- .debug_str     0x00084a19        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
+ .debug_str     0x00084a25        0x0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
                                  0xda (size before relaxing)
 
-.debug_frame    0x00000000     0x307c
+.debug_frame    0x00000000     0x2fd8
  .debug_frame   0x00000000       0x58 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32f1xx.c.obj
  .debug_frame   0x00000058      0xc84 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.obj
  .debug_frame   0x00000cdc      0x334 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.obj
@@ -3371,56 +3354,48 @@ LOAD linker stubs
  .debug_frame   0x00001374      0x208 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.obj
  .debug_frame   0x0000157c      0x428 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.obj
  .debug_frame   0x000019a4      0x944 cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.obj
- .debug_frame   0x000022e8      0x3b0 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
- .debug_frame   0x00002698      0x120 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
- .debug_frame   0x000027b8       0xc8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
- .debug_frame   0x00002880       0x34 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
- .debug_frame   0x000028b4       0xac D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubdf3.o)
- .debug_frame   0x00002960       0x24 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunsdfsi.o)
- .debug_frame   0x00002984       0x4c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
- .debug_frame   0x000029d0       0x38 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
- .debug_frame   0x00002a08       0x24 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
- .debug_frame   0x00002a2c      0x144 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
- .debug_frame   0x00002b70       0x7c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-snprintf.o)
- .debug_frame   0x00002bec       0x74 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sprintf.o)
- .debug_frame   0x00002c60       0x20 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
- .debug_frame   0x00002c80       0x38 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reent.o)
- .debug_frame   0x00002cb8       0x20 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-errno.o)
- .debug_frame   0x00002cd8       0x2c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
- .debug_frame   0x00002d04       0xb0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
- .debug_frame   0x00002db4       0x20 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strlen.o)
- .debug_frame   0x00002dd4       0x38 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
- .debug_frame   0x00002e0c       0x50 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
- .debug_frame   0x00002e5c       0x30 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
- .debug_frame   0x00002e8c       0x90 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-svfprintf.o)
- .debug_frame   0x00002f1c       0x60 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-vfprintf_i.o)
- .debug_frame   0x00002f7c       0x28 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memmove.o)
- .debug_frame   0x00002fa4       0x2c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
- .debug_frame   0x00002fd0       0x28 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memchr-stub.o)
- .debug_frame   0x00002ff8       0x28 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
- .debug_frame   0x00003020       0x3c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reallocr.o)
- .debug_frame   0x0000305c       0x20 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-msizer.o)
+ .debug_frame   0x000022e8      0x388 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/main.c.obj
+ .debug_frame   0x00002670      0x13c CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_it.c.obj
+ .debug_frame   0x000027ac       0xc8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/stm32f1xx_hal_msp.c.obj
+ .debug_frame   0x00002874       0x34 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/Core/Src/sysmem.c.obj
+ .debug_frame   0x000028a8       0xac D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubdf3.o)
+ .debug_frame   0x00002954       0x4c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+ .debug_frame   0x000029a0       0x38 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+ .debug_frame   0x000029d8       0x24 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+ .debug_frame   0x000029fc      0x144 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00002b40       0x7c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-snprintf.o)
+ .debug_frame   0x00002bbc       0x20 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memset.o)
+ .debug_frame   0x00002bdc       0x38 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reent.o)
+ .debug_frame   0x00002c14       0x20 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-errno.o)
+ .debug_frame   0x00002c34       0x2c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-init.o)
+ .debug_frame   0x00002c60       0xb0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-lock.o)
+ .debug_frame   0x00002d10       0x20 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strcpy.o)
+ .debug_frame   0x00002d30       0x38 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-freer.o)
+ .debug_frame   0x00002d68       0x50 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00002db8       0x30 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00002de8       0x90 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-svfprintf.o)
+ .debug_frame   0x00002e78       0x60 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_frame   0x00002ed8       0x28 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memmove.o)
+ .debug_frame   0x00002f00       0x2c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00002f2c       0x28 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memchr-stub.o)
+ .debug_frame   0x00002f54       0x28 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-memcpy-stub.o)
+ .debug_frame   0x00002f7c       0x3c D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-reallocr.o)
+ .debug_frame   0x00002fb8       0x20 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-msizer.o)
 
 .debug_line_str
-                0x00000000      0x2b8
+                0x00000000      0x1b3
  .debug_line_str
-                0x00000000      0x2b8 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
+                0x00000000      0x1b3 CMakeFiles/DisplayBy_LCD16x2_I2C1.dir/startup_stm32f103xb.s.obj
                                  0xbe (size before relaxing)
  .debug_line_str
-                0x000002b8        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubdf3.o)
+                0x000001b3        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubdf3.o)
                                  0xe8 (size before relaxing)
  .debug_line_str
-                0x000002b8        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunsdfsi.o)
+                0x000001b3        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
                                  0xe8 (size before relaxing)
  .debug_line_str
-                0x000002b8        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+                0x000001b3        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
                                  0xe8 (size before relaxing)
  .debug_line_str
-                0x000002b8        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+                0x000001b3        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
                                  0xe8 (size before relaxing)
- .debug_line_str
-                0x000002b8        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
-                                 0xe8 (size before relaxing)
- .debug_line_str
-                0x000002b8        0x0 D:/IT/arm-gnu-toolchain-15.3.rel2-mingw-w64-x86_64-arm-none-eabi/bin/../lib/gcc/arm-none-eabi/15.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libg_nano.a(libc_a-strlen.o)
-                                0x105 (size before relaxing)

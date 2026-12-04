@@ -25,3 +25,8 @@ or (not testing yet )
 - 3) chạy file python cmd test nhận data-fake từ stm32, CMD quyền admin:
 	python fake_stm32.py COM20
 	python app.py --serial COM21 --limit 20
+- 4) chay file exe duy nhat tai file thu muc co .exe, mo commandline quyen admin:
+	.\app.exe --serial COM5 --limit 5
+- 5) Vị trí file lưu trữ biển số xe:
+	\dist\output\plates.csv (file excel)
+	\dist\app.exe
