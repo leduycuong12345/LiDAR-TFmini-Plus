@@ -99,7 +99,7 @@ void UART2_Receive_And_SendToLCD(void)
     if (huart2.RxState == HAL_UART_STATE_READY)
         HAL_UART_Receive_IT(&huart2, &rx2_byte, 1);
 
-    if (rx2_ready)
+    /*if (rx2_ready)
     {
         char line[17];
         snprintf(line, sizeof(line), "%-16.16s", rx2_line); // pad to clear old text
@@ -107,6 +107,20 @@ void UART2_Receive_And_SendToLCD(void)
 
         LCD_SetCursor(0, 0);
         LCD_SendString(line);
+    }*/
+   if (rx2_ready)
+    {
+        char text[33], line1[17], line2[17];
+
+        snprintf(text, sizeof(text), "%-32.32s", rx2_line);   // pad/cut to 32
+        snprintf(line1, sizeof(line1), "%.16s", text);
+        snprintf(line2, sizeof(line2), "%.16s", text + 16);
+        rx2_ready = 0;
+
+        LCD_SetCursor(0, 0);
+        LCD_SendString(line1);
+        LCD_SetCursor(0, 1);
+        LCD_SendString(line2);
     }
 }
 //init velocity
