@@ -43,10 +43,10 @@
 
 /* Private variables ---------------------------------------------------------*/
 I2C_HandleTypeDef hi2c1;
+I2C_HandleTypeDef hi2c2;
 
 UART_HandleTypeDef huart1;
 UART_HandleTypeDef huart2;
-UART_HandleTypeDef huart3;
 
 /* USER CODE BEGIN PV */
 
@@ -58,7 +58,7 @@ static void MX_GPIO_Init(void);
 static void MX_I2C1_Init(void);
 static void MX_USART1_UART_Init(void);
 static void MX_USART2_UART_Init(void);
-static void MX_USART3_UART_Init(void);
+static void MX_I2C2_Init(void);
 /* USER CODE BEGIN PFP */
 
 /* USER CODE END PFP */
@@ -86,44 +86,27 @@ void displayOutput_UART1()
     HAL_Delay(1000);
 }
 #define RX_BUFFER_SIZE 128
-char* UART_ReceiveString(UART_HandleTypeDef *huart)
+/* USER CODE BEGIN PV */
+uint8_t rx2_byte;
+char rx2_buffer[RX_BUFFER_SIZE];          // line being received
+char rx2_line[RX_BUFFER_SIZE];            // completed line
+volatile uint16_t rx2_index = 0;
+volatile uint8_t rx2_ready = 0;
+/* USER CODE END PV */
+void UART2_Receive_And_SendToLCD(void)
 {
-    static char rx_buffer[RX_BUFFER_SIZE];
-    static uint16_t index = 0;
+    // restart reception if it ever stopped
+    if (huart2.RxState == HAL_UART_STATE_READY)
+        HAL_UART_Receive_IT(&huart2, &rx2_byte, 1);
 
-    uint8_t ch;
-
-    if (HAL_UART_Receive(huart, &ch, 1, 10) == HAL_OK)
+    if (rx2_ready)
     {
-        if (ch == '\n')
-        {
-            rx_buffer[index] = '\0';
-            index = 0;
-            return rx_buffer;
-        }
+        char line[17];
+        snprintf(line, sizeof(line), "%-16.16s", rx2_line); // pad to clear old text
+        rx2_ready = 0;
 
-        if (ch != '\r' && index < RX_BUFFER_SIZE - 1)
-        {
-            rx_buffer[index++] = ch;
-        }
-    }
-
-    return NULL;
-}
-void UART2_ReceiveStringFromSTM32_And_SendToLCD()
-{
-    char msg[40];
-    char *received;
-    received = UART_ReceiveString(&huart2);// nhan thong tin cung tu cong huart2
-
-    if (received != NULL)
-    {
-        int len3 = snprintf(msg, sizeof(msg), "%s\n", received);
-
-        //HAL_UART_Transmit(&huart3, (uint8_t*)msg, len3, 100); //send to arduino via huart3
-        LCD_SendString(received); //send directly to LCD i2c1
-
-        HAL_GPIO_TogglePin(GPIOC, GPIO_PIN_13);//if reach this code turn the led on
+        LCD_SetCursor(0, 0);
+        LCD_SendString(line);
     }
 }
 //init velocity
@@ -145,6 +128,7 @@ uint8_t last[9];
 static uint16_t previousDistance = 0;
 static uint32_t previousTime = 0;
 static uint8_t firstRun = 1;
+
 
 #define MIN_STRENGTH 100
 //init velocity
@@ -176,6 +160,24 @@ void HAL_UART_RxCpltCallback(UART_HandleTypeDef *huart)
         tfmini_feed(rx_byte);
         HAL_UART_Receive_IT(&huart1, &rx_byte, 1);
     }
+    else if (huart->Instance == USART2)
+    {
+        if (rx2_byte == '\n')
+        {
+            rx2_buffer[rx2_index] = '\0';
+            if (rx2_index > 0 && !rx2_ready)
+            {
+                strcpy(rx2_line, rx2_buffer);
+                rx2_ready = 1;
+            }
+            rx2_index = 0;
+        }
+        else if (rx2_byte != '\r' && rx2_index < RX_BUFFER_SIZE - 1)
+        {
+            rx2_buffer[rx2_index++] = rx2_byte;
+        }
+        HAL_UART_Receive_IT(&huart2, &rx2_byte, 1);
+    }
 }
 
 void HAL_UART_ErrorCallback(UART_HandleTypeDef *huart)
@@ -187,6 +189,8 @@ void HAL_UART_ErrorCallback(UART_HandleTypeDef *huart)
         __HAL_UART_CLEAR_NEFLAG(huart);
         HAL_UART_Receive_IT(&huart1, &rx_byte, 1);
     }
+    else if (huart->Instance == USART2)
+        HAL_UART_Receive_IT(&huart2, &rx2_byte, 1);
 }
 
 double calculateVelocity_laiGan_raXa_vatTheDungyen_khongPhatHienVatThe(uint16_t distance,uint16_t strength)
@@ -370,23 +374,56 @@ int main(void)
   MX_I2C1_Init();
   MX_USART1_UART_Init();
   MX_USART2_UART_Init();
-  MX_USART3_UART_Init();
+  MX_I2C2_Init();
   /* USER CODE BEGIN 2 */
   //LCD_Init(&hi2c1);
   HAL_UART_Receive_IT(&huart1, &rx_byte, 1);
+  HAL_UART_Receive_IT(&huart2, &rx2_byte, 1);   // add this
   char msg[100];
-  LCD_Init(&hi2c1);
+  LCD_Init(&hi2c2);
+  /*LCD_SetCursor(0, 0);
   LCD_Print32("Hello from STM32 I2C1 LCD1602!");
-  /* USER CODE END 2 */
+  LCD_SetCursor(1, 0);
+  LCD_SendString("Hello from STM32 I2C1 LCD1602!");*/
+    /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
+  uint32_t last_tx = 0;
+
+  while (1)
+  {
+      if (HAL_GetTick() - last_tx >= 840)
+      {
+          last_tx = HAL_GetTick();
+
+          if (data_ready)
+          {
+              data_ready = 0;
+              /*int len = snprintf(msg, sizeof(msg),
+                                "Dist: %u cm | Str: %u | Temp: %.1f C\r\n",
+                                lidar_dist, lidar_str, lidar_temp);
+              HAL_UART_Transmit(&huart2, (uint8_t *)msg, len, 100);*/
+              calculateVelocity_laiGan_raXa_vatTheDungyen_khongPhatHienVatThe(lidar_dist, lidar_str);
+          }
+          else
+          {
+              int len = snprintf(msg, sizeof(msg), "no new data from lidar yet\r\n");
+              HAL_UART_Transmit(&huart2, (uint8_t *)msg, len, 100);
+          }
+      }
+
+      UART2_Receive_And_SendToLCD();   // runs continuously
+  }
   while (1)
   {
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
-    
+    /*LCD_SetCursor(0, 0);
+    LCD_Print32("Hello from STM32 I2C1 LCD1602!");
+    LCD_SetCursor(1, 0);
+    LCD_SendString("!!!!!!!!!!!!!!!");*/
     if (data_ready) {
             data_ready = 0;
             int len = snprintf(msg, sizeof(msg),
@@ -407,7 +444,6 @@ int main(void)
     }
   
     HAL_Delay(840);
-    UART2_ReceiveStringFromSTM32_And_SendToLCD();
   }
   /* USER CODE END 3 */
 }
@@ -483,6 +519,40 @@ static void MX_I2C1_Init(void)
 }
 
 /**
+  * @brief I2C2 Initialization Function
+  * @param None
+  * @retval None
+  */
+static void MX_I2C2_Init(void)
+{
+
+  /* USER CODE BEGIN I2C2_Init 0 */
+
+  /* USER CODE END I2C2_Init 0 */
+
+  /* USER CODE BEGIN I2C2_Init 1 */
+
+  /* USER CODE END I2C2_Init 1 */
+  hi2c2.Instance = I2C2;
+  hi2c2.Init.ClockSpeed = 100000;
+  hi2c2.Init.DutyCycle = I2C_DUTYCYCLE_2;
+  hi2c2.Init.OwnAddress1 = 0;
+  hi2c2.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
+  hi2c2.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
+  hi2c2.Init.OwnAddress2 = 0;
+  hi2c2.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
+  hi2c2.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
+  if (HAL_I2C_Init(&hi2c2) != HAL_OK)
+  {
+    Error_Handler();
+  }
+  /* USER CODE BEGIN I2C2_Init 2 */
+
+  /* USER CODE END I2C2_Init 2 */
+
+}
+
+/**
   * @brief USART1 Initialization Function
   * @param None
   * @retval None
@@ -545,39 +615,6 @@ static void MX_USART2_UART_Init(void)
   /* USER CODE BEGIN USART2_Init 2 */
 
   /* USER CODE END USART2_Init 2 */
-
-}
-
-/**
-  * @brief USART3 Initialization Function
-  * @param None
-  * @retval None
-  */
-static void MX_USART3_UART_Init(void)
-{
-
-  /* USER CODE BEGIN USART3_Init 0 */
-
-  /* USER CODE END USART3_Init 0 */
-
-  /* USER CODE BEGIN USART3_Init 1 */
-
-  /* USER CODE END USART3_Init 1 */
-  huart3.Instance = USART3;
-  huart3.Init.BaudRate = 115200;
-  huart3.Init.WordLength = UART_WORDLENGTH_8B;
-  huart3.Init.StopBits = UART_STOPBITS_1;
-  huart3.Init.Parity = UART_PARITY_NONE;
-  huart3.Init.Mode = UART_MODE_TX_RX;
-  huart3.Init.HwFlowCtl = UART_HWCONTROL_NONE;
-  huart3.Init.OverSampling = UART_OVERSAMPLING_16;
-  if (HAL_UART_Init(&huart3) != HAL_OK)
-  {
-    Error_Handler();
-  }
-  /* USER CODE BEGIN USART3_Init 2 */
-
-  /* USER CODE END USART3_Init 2 */
 
 }
 
